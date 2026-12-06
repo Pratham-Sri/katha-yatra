@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #fbf7ef;
+  --color-ink: #28243f;
+  --color-plum: #33284a;
+  --color-clay: #914627;
+  --color-line: #ded4c5;
+}
+
+@layer base {
+  body { @apply m-0 bg-paper text-ink; font: 17px/1.55 "Segoe UI", system-ui, sans-serif; }
+  a { @apply text-inherit no-underline; }
+  button, input, select, textarea { font: inherit; }
+  button:focus-visible, a:focus-visible { @apply outline-3 outline-offset-3 outline-amber-700; }
+}
+
+@layer components {
+  header { @apply border-b border-line; }
+  .bar, main, footer { @apply mx-auto max-w-[1020px] px-7; }
+  .bar { @apply flex min-h-20 items-center justify-between gap-4; }
+  .brand { @apply text-[28px] font-semibold; font-family: Georgia, serif; }
+  .mark { @apply align-middle text-[32px] text-clay; }
+  nav, .actions { @apply flex flex-wrap items-center gap-2.5; }
+  nav a { @apply px-3 py-2.5 text-[15px]; }
+  nav a:hover { @apply text-clay; }
+  main { @apply min-h-[70vh] pb-8 pt-8; }
+  h1, h2, h3 { @apply mb-3 font-normal leading-tight; font-family: Georgia, serif; }
+  h1 { @apply text-5xl tracking-tight md:text-7xl; }
+  h2 { @apply text-[32px]; }
+  h3 { @apply text-2xl; }
+  .eyebrow { @apply text-xs font-bold uppercase tracking-[.13em] text-clay; }
+  .hero { @apply relative isolate my-5 mb-8 overflow-hidden rounded-xl bg-gradient-to-br from-[#26253e] via-[#423149] to-[#835238] p-6 text-[#fff5df] md:p-14; }
+  .hero > :not(.cover-art) { @apply relative z-10 max-w-[57%] md:max-w-[52%]; }
+  .cover-art { @apply absolute right-0 top-0 h-full w-1/2 object-cover opacity-70; mask-image: linear-gradient(to right, transparent, #000 20%); }
+  .btn, button { @apply inline-flex min-h-11 cursor-pointer items-center justify-center rounded-md border border-line bg-[#fffaf2] px-4 py-2 text-ink; }
+  .btn:hover, button:hover { @apply border-clay; }
+  .primary { @apply border-plum bg-plum text-white; }
+  .grid { @apply grid gap-4 md:grid-cols-2 lg:grid-cols-3; }
+  .card, article, .panel { @apply block rounded-xl border border-line bg-[#fffdf7] p-6; }
+  .card:hover { @apply border-clay; }
+  .meta, footer { @apply text-sm text-[#685e65]; }
+  footer { @apply border-t border-line pb-8 pt-5; }
+  .section { @apply mt-7; }
+  .reading { @apply max-w-[760px]; }
+  .reading p { @apply leading-loose; }
+  .reading section + section { @apply mt-6; }
+  .scene-art { @apply my-5 mb-7; }
+  .scene-art img, .imagecard img { @apply block w-full rounded-md; }
+  .scene-art figcaption { @apply mt-1 text-[13px] text-[#685e65]; }
+  .quote { @apply border-l-[3px] border-[#bc8247] pl-4 text-[22px]; }
+  .options { @apply grid gap-2; }
+  .options button { @apply justify-start text-left; }
+  .notice { @apply font-semibold text-[#604626]; }
+  .back { @apply mb-3 inline-block text-clay; }
+  .pill { @apply inline-block text-[13px] text-clay; }
+  label { @apply block text-[15px] font-semibold; }
+  input, select, textarea { @apply my-1 mb-3 block w-full rounded-md border border-line bg-[#fffdf7] p-2.5 text-ink; }
+}
+
+@media (max-width: 650px) {
+  .bar, main, footer { @apply px-[18px]; }
+  .bar { @apply flex-col items-start gap-0 pt-2; }
+  nav { @apply w-full justify-between gap-0; }
+  nav a { @apply px-1.5 py-2.5; }
+  .hero > :not(.cover-art) { @apply max-w-full; }
+  .cover-art { @apply static mb-5 h-44 w-full; mask-image: none; }
+}
