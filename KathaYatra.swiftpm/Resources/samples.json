@@ -1,0 +1,20 @@
+[
+  {
+    "id": "shiva",
+    "reference": "Vidyeśvara Saṃhitā 1.7.16",
+    "iast": "ityuktvā sūkaratanurviṣṇustasyādimīyivān tathā brahmāhaṃ satanustadaṃtaṃ vīkṣituṃ yayau",
+    "sanskrit": "इत्युक्त्वा सूकरतनुर्विष्णुस्तस्यादिमीयिवान् तथा ब्रह्माहं सतनुस्तदंतं वीक्षितुं ययौ",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Sivapurana_books_1_7_cleaned_with_devanagari.csv",
+    "record": 231,
+    "sha256": "35cea519c960c9ef3c867be5769e6902c1cb2fbf83f611b5788cfd296fc1d24f"
+  },
+  {
+    "id": "vishnu",
+    "reference": "Viṣṇu Purāṇa 1.12.92",
+    "iast": "saptarṣīṇām aśeṣāṇāṃ ye ca vaimānikāḥ surāḥ sarveṣām upari sthānaṃ tava dattaṃ mayā dhruva",
+    "sanskrit": "सप्तर्षीणाम् अशेषाणां ये च वैमानिकाः सुराः सर्वेषाम् उपरि स्थानं तव दत्तं मया ध्रुव",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Vishnupurana_cleaned_with_devanagari.csv",
+    "record": 55,
+    "sha256": "13e171f56c344e6489907dbef3accdb01927d8eed42d168df4cac79d0d13e21d"
+  }
+]

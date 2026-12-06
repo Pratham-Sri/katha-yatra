@@ -1,0 +1,238 @@
+[
+  {
+    "id": "agnipurana",
+    "title": "Agni Purana",
+    "rows": 11042,
+    "fields": [
+      "Chapter",
+      "Verse",
+      "Sanskrit_IAST",
+      "Sanskrit_Devanagari"
+    ],
+    "filename": "Agnipurana_cleaned_with_devanagari.csv",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Agnipurana_cleaned_with_devanagari.csv",
+    "sha256": "169580c68fb4f4a368f5f974d38d7ee1a5678499502c16b83ad291e3f7479707"
+  },
+  {
+    "id": "bhagavatam",
+    "title": "Bhagavata Purana",
+    "rows": 14092,
+    "fields": [
+      "Skandha",
+      "Chapter",
+      "Verse",
+      "Sanskrit_IAST",
+      "Sanskrit_Devanagari"
+    ],
+    "filename": "Bhagavatam_cleaned_with_devanagari.csv",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Bhagavatam_cleaned_with_devanagari.csv",
+    "sha256": "0f9b4a23ab4ae512fb97dea0559d9379a9c47924854c6652473ac712cd2082f8"
+  },
+  {
+    "id": "brahmandapurana",
+    "title": "Brahmanda Purana",
+    "rows": 13746,
+    "fields": [
+      "Khanda",
+      "Chapter",
+      "Verse",
+      "Sanskrit_IAST",
+      "Sanskrit_Devanagari"
+    ],
+    "filename": "Brahmandapurana_cleaned_with_devanagari.csv",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Brahmandapurana_cleaned_with_devanagari.csv",
+    "sha256": "1f47da45fdbb4818d829926bc60cb90e48abda7bdd65c09634fc3a7889d91383"
+  },
+  {
+    "id": "brahmapurana",
+    "title": "Brahma Purana",
+    "rows": 13257,
+    "fields": [
+      "Chapter",
+      "Verse",
+      "Sanskrit_IAST",
+      "Sanskrit_Devanagari"
+    ],
+    "filename": "Brahmapurana_cleaned_with_devanagari.csv",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Brahmapurana_cleaned_with_devanagari.csv",
+    "sha256": "ab87197a0e58b7fca5de84ece1d1339fc21ba07c51c9afe81064ecf2fbdb57ed"
+  },
+  {
+    "id": "devigita",
+    "title": "Devi Gita",
+    "rows": 510,
+    "fields": [
+      "Chapter",
+      "Verse",
+      "Sanskrit_IAST",
+      "Sanskrit_Devanagari"
+    ],
+    "filename": "Devigita_cleaned_with_devanagari.csv",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Devigita_cleaned_with_devanagari.csv",
+    "sha256": "dc19c6093cdeff8fa8f9dffc69ce00093bd3ef0a2ad77aeb80eafb14a99586d9"
+  },
+  {
+    "id": "garudapurana",
+    "title": "Garuda Purana",
+    "rows": 11972,
+    "fields": [
+      "Section",
+      "Khanda",
+      "Chapter",
+      "Verse",
+      "Sanskrit_IAST",
+      "Sanskrit_Devanagari"
+    ],
+    "filename": "Garudapurana_cleaned_with_devanagari.csv",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Garudapurana_cleaned_with_devanagari.csv",
+    "sha256": "0150e5622b6e16f09da8ac92c2320e47d2937588207a471f60d3675fb7dbd937"
+  },
+  {
+    "id": "kurmapurana",
+    "title": "Kurma Purana",
+    "rows": 5824,
+    "fields": [
+      "Vibhaga",
+      "Section",
+      "Chapter",
+      "Verse",
+      "Sanskrit_IAST",
+      "Sanskrit_Devanagari"
+    ],
+    "filename": "Kurmapurana_cleaned_with_devanagari.csv",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Kurmapurana_cleaned_with_devanagari.csv",
+    "sha256": "4727fd72e45dcc4c088ea867618bb95dcc1627997b624a486508db8c85c73b9a"
+  },
+  {
+    "id": "markandeyapurana",
+    "title": "Markandeya Purana",
+    "rows": 4525,
+    "fields": [
+      "Section",
+      "Chapter",
+      "Verse",
+      "Sanskrit_IAST",
+      "Sanskrit_Devanagari"
+    ],
+    "filename": "Markandeyapurana_cleaned_with_devanagari.csv",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Markandeyapurana_cleaned_with_devanagari.csv",
+    "sha256": "f4bb14af00c9a7ed1aa657e6a0b9906ad39f59d1d036fa1d12442a2f7124b926"
+  },
+  {
+    "id": "matsyapurana",
+    "title": "Matsya Purana",
+    "rows": 8552,
+    "fields": [
+      "Section",
+      "Chapter",
+      "Verse",
+      "Sanskrit_IAST",
+      "Sanskrit_Devanagari"
+    ],
+    "filename": "Matsyapurana_cleaned_with_devanagari.csv",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Matsyapurana_cleaned_with_devanagari.csv",
+    "sha256": "edf38e17298398167e9cb19ae99f64554e51c5e80946d2df5eee04e0d46fa3bb"
+  },
+  {
+    "id": "naradapurana",
+    "title": "Narada Purana",
+    "rows": 15605,
+    "fields": [
+      "Khanda",
+      "Chapter",
+      "Verse",
+      "Sanskrit_IAST",
+      "Sanskrit_Devanagari"
+    ],
+    "filename": "Naradapurana_cleaned_with_devanagari.csv",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Naradapurana_cleaned_with_devanagari.csv",
+    "sha256": "37e0f96fe5d2fe94ebe31e7bfc52d5c0674bfe941cdb1b2d388b839da0903c8e"
+  },
+  {
+    "id": "narasimhapurana",
+    "title": "Narasimha Purana",
+    "rows": 3358,
+    "fields": [
+      "Chapter",
+      "Verse",
+      "Sanskrit_IAST",
+      "Sanskrit_Devanagari"
+    ],
+    "filename": "Narasimhapurana_cleaned_with_devanagari.csv",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Narasimhapurana_cleaned_with_devanagari.csv",
+    "sha256": "acd0e8177e196e5552d779a69324b5d1d8cc5bdd784d257eb95c640cbbabc40b"
+  },
+  {
+    "id": "sivapurana",
+    "title": "Shiva Purana",
+    "rows": 1539,
+    "fields": [
+      "Book",
+      "Chapter",
+      "Verse",
+      "Sanskrit_IAST",
+      "Sanskrit_Devanagari"
+    ],
+    "filename": "Sivapurana_books_1_7_cleaned_with_devanagari.csv",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Sivapurana_books_1_7_cleaned_with_devanagari.csv",
+    "sha256": "35cea519c960c9ef3c867be5769e6902c1cb2fbf83f611b5788cfd296fc1d24f"
+  },
+  {
+    "id": "skandapurana",
+    "title": "Skanda Purana · Reva Khanda",
+    "rows": 6723,
+    "fields": [
+      "Chapter",
+      "Verse",
+      "Sanskrit_IAST",
+      "Sanskrit_Devanagari"
+    ],
+    "filename": "Skandapurana_Revakanda_cleaned_with_devanagari.csv",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Skandapurana_Revakanda_cleaned_with_devanagari.csv",
+    "sha256": "5e05c73ec5c767a0b2d9c7e0d030ccd45416b016c40f036f5e9bac737c589e75"
+  },
+  {
+    "id": "vamanapurana",
+    "title": "Vamana Purana · Saromahatmya",
+    "rows": 1170,
+    "fields": [
+      "Chapter",
+      "Verse",
+      "Sanskrit_IAST",
+      "Sanskrit_Devanagari"
+    ],
+    "filename": "Vamanapurana_Saromahatmya_cleaned_with_devanagari.csv",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Vamanapurana_Saromahatmya_cleaned_with_devanagari.csv",
+    "sha256": "adeaa2088b28db8568036f861005cb3fbd2549e9286e5c51179b0ed4d42a6369"
+  },
+  {
+    "id": "vayupurana",
+    "title": "Vayu Purana · Reva Khanda",
+    "rows": 7776,
+    "fields": [
+      "Chapter",
+      "Verse",
+      "Sanskrit_IAST",
+      "Sanskrit_Devanagari"
+    ],
+    "filename": "Vayupurana_Revakhanda_cleaned_with_devanagari.csv",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Vayupurana_Revakhanda_cleaned_with_devanagari.csv",
+    "sha256": "6652f9fb65c60ee4e5f866fe65b79705e274b7530e026b7a7899069c78e35160"
+  },
+  {
+    "id": "vishnupurana",
+    "title": "Vishnu Purana",
+    "rows": 489,
+    "fields": [
+      "Book",
+      "Chapter",
+      "Verse",
+      "Subverse",
+      "Sanskrit_IAST",
+      "Sanskrit_Devanagari"
+    ],
+    "filename": "Vishnupurana_cleaned_with_devanagari.csv",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Vishnupurana_cleaned_with_devanagari.csv",
+    "sha256": "13e171f56c344e6489907dbef3accdb01927d8eed42d168df4cac79d0d13e21d"
+  }
+]

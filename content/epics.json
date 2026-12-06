@@ -1,0 +1,170 @@
+[
+  {
+    "id": "ramayana-1",
+    "title": "Ramayana \u00b7 Book 1",
+    "sections": 75,
+    "url": "https://www.gutenberg.org/ebooks/24869",
+    "credit": "Ralph T. H. Griffith, 1870\u20131874 \u00b7 Project Gutenberg ebook 24869"
+  },
+  {
+    "id": "ramayana-2",
+    "title": "Ramayana \u00b7 Book 2",
+    "sections": 119,
+    "url": "https://www.gutenberg.org/ebooks/24869",
+    "credit": "Ralph T. H. Griffith, 1870\u20131874 \u00b7 Project Gutenberg ebook 24869"
+  },
+  {
+    "id": "ramayana-3",
+    "title": "Ramayana \u00b7 Book 3",
+    "sections": 76,
+    "url": "https://www.gutenberg.org/ebooks/24869",
+    "credit": "Ralph T. H. Griffith, 1870\u20131874 \u00b7 Project Gutenberg ebook 24869"
+  },
+  {
+    "id": "ramayana-4",
+    "title": "Ramayana \u00b7 Book 4",
+    "sections": 67,
+    "url": "https://www.gutenberg.org/ebooks/24869",
+    "credit": "Ralph T. H. Griffith, 1870\u20131874 \u00b7 Project Gutenberg ebook 24869"
+  },
+  {
+    "id": "ramayana-5",
+    "title": "Ramayana \u00b7 Book 5",
+    "sections": 55,
+    "url": "https://www.gutenberg.org/ebooks/24869",
+    "credit": "Ralph T. H. Griffith, 1870\u20131874 \u00b7 Project Gutenberg ebook 24869"
+  },
+  {
+    "id": "ramayana-6",
+    "title": "Ramayana \u00b7 Book 6",
+    "sections": 101,
+    "url": "https://www.gutenberg.org/ebooks/24869",
+    "credit": "Ralph T. H. Griffith, 1870\u20131874 \u00b7 Project Gutenberg ebook 24869"
+  },
+  {
+    "id": "mahabharata-1",
+    "title": "Mahabharata \u00b7 Book 1",
+    "sections": 237,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha01.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-2",
+    "title": "Mahabharata \u00b7 Book 2",
+    "sections": 81,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha02.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-3",
+    "title": "Mahabharata \u00b7 Book 3",
+    "sections": 314,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha03.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-4",
+    "title": "Mahabharata \u00b7 Book 4",
+    "sections": 73,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha04.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-5",
+    "title": "Mahabharata \u00b7 Book 5",
+    "sections": 200,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha05.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-6",
+    "title": "Mahabharata \u00b7 Book 6",
+    "sections": 125,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha06.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-7",
+    "title": "Mahabharata \u00b7 Book 7",
+    "sections": 200,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha07.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-8",
+    "title": "Mahabharata \u00b7 Book 8",
+    "sections": 97,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha08.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-9",
+    "title": "Mahabharata \u00b7 Book 9",
+    "sections": 66,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha09.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-10",
+    "title": "Mahabharata \u00b7 Book 10",
+    "sections": 19,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha10.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-11",
+    "title": "Mahabharata \u00b7 Book 11",
+    "sections": 28,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha11.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-12",
+    "title": "Mahabharata \u00b7 Book 12",
+    "sections": 360,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha12.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-13",
+    "title": "Mahabharata \u00b7 Book 13",
+    "sections": 166,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha13.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-14",
+    "title": "Mahabharata \u00b7 Book 14",
+    "sections": 93,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha14.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-15",
+    "title": "Mahabharata \u00b7 Book 15",
+    "sections": 40,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha15.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-16",
+    "title": "Mahabharata \u00b7 Book 16",
+    "sections": 9,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha16.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-17",
+    "title": "Mahabharata \u00b7 Book 17",
+    "sections": 4,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha17.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  },
+  {
+    "id": "mahabharata-18",
+    "title": "Mahabharata \u00b7 Book 18",
+    "sections": 7,
+    "url": "https://github.com/aasi-archive/mbh/blob/3b6591bd1d6e3b10998eb2f7e859e5edb75445d9/txt/maha18.txt",
+    "credit": "Kisari Mohan Ganguli, 1883\u20131896 \u00b7 Sacred Texts / AASI transcription"
+  }
+]

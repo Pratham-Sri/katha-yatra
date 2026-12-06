@@ -1,0 +1,146 @@
+[
+  {
+    "id": "seven",
+    "type": "Telling",
+    "title": "Who taught Dhruva in the Vishnu Purana?",
+    "body": "Dhruva describes his wish to seven sages. They teach him how to worship Vishnu. He carries their instruction with him to Madhuvana.",
+    "ref": "Vishnu Purana I.11",
+    "url": "https://sacred-texts.com/hin/vp/vp046.htm",
+    "lesson": "pole-star"
+  },
+  {
+    "id": "narada",
+    "type": "Telling",
+    "title": "Who meets Dhruva in the Bhagavata Purana?",
+    "body": "Narada hears of the boy’s resolve, approaches him and puts a hand on his head. Later in the chapter he gives Dhruva a mantra and directions for worship.",
+    "ref": "Bhagavata Purana 4.8.25–54",
+    "url": "https://vedabase.io/en/library/sb/4/8/25/",
+    "lesson": "pole-star"
+  },
+  {
+    "id": "river",
+    "type": "Place",
+    "title": "Where does Dhruva practise?",
+    "body": "Madhuvana lies beside the Yamuna in this telling. After leaving the sages, Dhruva goes there to direct his attention towards Vishnu. Knowing the place helps explain the transition from the court to the forest.",
+    "ref": "Vishnu Purana I.12",
+    "url": "https://sacred-texts.com/hin/vp/vp047.htm",
+    "lesson": "pole-star"
+  },
+  {
+    "id": "night",
+    "type": "Festival",
+    "title": "How does the pillar connect to Shivaratri?",
+    "body": "In the Vidyeśvara Saṃhitā, Brahma and Vishnu worship Shiva after the encounter with the pillar. Shiva gives the day a special place in his worship and names it Shivaratri. This is one textual account of the observance.",
+    "ref": "Shiva Purana, Vidyeśvara Saṃhitā 9",
+    "url": "https://vedapath.app/en/shiva-purana/vidyeshvara/9",
+    "lesson": "pillar"
+  },
+  {
+    "id": "flower",
+    "type": "Question",
+    "title": "Why does the ketaki flower matter?",
+    "body": "The falling flower cannot tell Brahma where the column ends. Yet it agrees to support his claim to have reached the top. Its testimony persuades Vishnu until Shiva appears.",
+    "ref": "Shiva Purana, Vidyeśvara Saṃhitā 7",
+    "url": "https://vedapath.app/en/shiva-purana/vidyeshvara/7",
+    "lesson": "pillar"
+  },
+  {
+    "id": "ring",
+    "type": "Epic reading",
+    "title": "How does Sita recognise Rama’s messenger?",
+    "body": "In Lanka, Hanuman offers Sita a ring bearing Rama’s name. She knows the ring. A stranger’s account has suddenly become personal evidence that Rama sent him. Sita asks for news of Rama, and Hanuman can at last speak with her as a trusted messenger.",
+    "ref": "Valmiki Ramayana, Sundara Kanda 36",
+    "url": "https://www.valmikiramayan.net/sundara/sarga36/sundararoman36.htm",
+    "lesson": null
+  },
+  {
+    "id": "lake",
+    "type": "Epic reading",
+    "title": "Why does Yudhishthira choose Nakula?",
+    "body": "Beside the lake, the Yaksha allows Yudhishthira to choose one fallen brother to live again. Yudhishthira himself is a living son of Kunti. Choosing Nakula would give Madri a living son too. Hearing his reason, the Yaksha restores all four brothers.",
+    "ref": "Mahabharata, Vana Parva, Yaksha dialogue",
+    "url": "https://vishvasa.github.io/mahAbhAratam/vyAsaH/audIchya-pAThaH/sarva-prastutiH/03_vanaparva/22_AraNeyaparva/313_yaxaprashnane/",
+    "lesson": null
+  },
+  {
+    "id": "family",
+    "type": "Family",
+    "title": "Who are Dhruva’s parents and brother?",
+    "body": "King Uttanapada and Suniti are Dhruva’s parents. Uttama is the son of Uttanapada and Suruchi. The two boys share a father. Their mothers’ different standing at court sets the story in motion.",
+    "ref": "Vishnu Purana I.11",
+    "url": "https://sacred-texts.com/hin/vp/vp046.htm",
+    "lesson": "pole-star"
+  },
+  {
+    "id": "jewel",
+    "type": "Epic reading",
+    "title": "What can Hanuman carry back?",
+    "body": "Hanuman has brought Sita a ring. Now he needs something that will tell Rama he has truly found her. She recalls a crow that troubled her at Chitrakuta, a memory Rama will recognise, and entrusts Hanuman with a jewel she wore on her head. The messenger will carry home both an object and a shared memory.",
+    "ref": "Valmiki Ramayana, Sundara Kanda 38",
+    "url": "https://www.valmikiramayan.net/sundara/sarga38/sundararoman38.htm",
+    "lesson": null
+  },
+  {
+    "id": "onam",
+    "type": "Festival",
+    "title": "Why does Kerala welcome Mahabali at Onam?",
+    "body": "In a Kerala festival tradition, the king asks to see his people again. His annual return gives the celebration its welcome-home character. Read this beside the account of Bali receiving a home in Sutala to see what each telling emphasises.",
+    "ref": "Kerala Tourism · Mahabali tradition",
+    "url": "https://www.keralatourism.org/onam/history/mahabali-legend",
+    "lesson": "vamana"
+  },
+  {
+    "id": "janmashtami",
+    "type": "Festival",
+    "title": "What does Janmashtami celebrate?",
+    "body": "Janmashtami marks Krishna’s birth. Songs, worship and offerings recall him as a child. The cowherd stories in this library follow the child into the landscape of Braj, where forest, river and hill each become part of his life.",
+    "ref": "Incredible India · Janmashtami",
+    "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/janmashtami",
+    "lesson": "govardhana"
+  },
+  {
+    "id": "parikrama",
+    "type": "Place",
+    "title": "Why do pilgrims walk around Govardhan?",
+    "body": "The hill itself is an object of devotion. A pilgrim can honour it by walking a circuit around it, a practice called parikrama. In the story, the cowherds walk around the hill before the storm ever breaks.",
+    "ref": "Incredible India · Govardhan Parikrama",
+    "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/mathura-vrindavan/govardhan-parikrama.html",
+    "lesson": "govardhana"
+  },
+  {
+    "id": "thrikkakara",
+    "type": "Place",
+    "title": "Vamana and Mahabali at Thrikkakara",
+    "body": "During Onam, the Vamana Moorthy temple in Thrikkakara honours both Vamana and Mahabali. The feast places the king’s remembered homecoming within a present-day community practice.",
+    "ref": "Kerala Tourism · Thrikkakara Sadya",
+    "url": "https://www.keralatourism.org/onam/ona-sadya/thrikkakkara-sadya",
+    "lesson": "vamana"
+  },
+  {
+    "id": "prahlada",
+    "type": "Telling",
+    "title": "Prahlada and the palace pillar",
+    "body": "Hiranyakashipu demands to know whether the Lord whom his son trusts is present even in a pillar. He strikes it. A tremendous sound precedes the appearance of Narasimha, whose form brings together human and lion. Compare this pillar with the column of fire in the Shiva Purana: a similar image becomes the centre of a different episode.",
+    "ref": "Bhagavata Purana 7.8",
+    "url": "https://vedabase.io/en/library/sb/7/8/",
+    "lesson": "pillar"
+  },
+  {
+    "id": "rukmini",
+    "type": "Telling",
+    "title": "Rukmini sends a letter",
+    "body": "Facing a marriage arranged against her wishes, Rukmini entrusts a message to a brahmin. She tells Krishna of her choice and describes when he can meet her as she leaves for worship. The messenger brings her words to Dvaraka, giving her a voice in a decision her family has tried to make for her.",
+    "ref": "Bhagavata Purana 10.52",
+    "url": "https://vedabase.io/en/library/sb/10/52/",
+    "lesson": null
+  },
+  {
+    "id": "sudama",
+    "type": "Telling",
+    "title": "A friend arrives with flattened rice",
+    "body": "Sudama brings a modest bundle of flattened rice to Krishna. He is embarrassed to offer it, yet Krishna eagerly accepts the gift. Sudama goes home without asking for wealth. Only on his return does he discover the change in his household, and understand the generosity of his friend.",
+    "ref": "Bhagavata Purana 10.81",
+    "url": "https://vedabase.io/en/library/sb/10/81/",
+    "lesson": null
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "gajendra",
+    "record": 6426,
+    "iast": "so 'ntaḥsarasy urubalena gṛhīta ārto dṛṣṭvā garutmati hariṃ kha upāttacakram so 'ntaḥsarasy urubalena gṛhīta ārto dṛṣṭvā garutmati hariṃ kha upāttacakram utkṣipya sāmbujakaraṃ giramāha kṛcchrān nārāyaṇākhilaguro bhagavan namaste",
+    "sanskrit": "सो ऽन्तःसरस्य् उरुबलेन गृहीत आर्तो दृष्ट्वा गरुत्मति हरिं ख उपात्तचक्रम् सो ऽन्तःसरस्य् उरुबलेन गृहीत आर्तो दृष्ट्वा गरुत्मति हरिं ख उपात्तचक्रम् उत्क्षिप्य साम्बुजकरं गिरमाह कृच्छ्रान् नारायणाखिलगुरो भगवन् नमस्ते",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Bhagavatam_cleaned_with_devanagari.csv",
+    "sha256": "0f9b4a23ab4ae512fb97dea0559d9379a9c47924854c6652473ac712cd2082f8"
+  },
+  {
+    "id": "vamana",
+    "record": 7135,
+    "iast": "bhp_08.22.002 śrībaliruvāca yady uttamaśloka bhavān mameritaṃ vaco vyalīkaṃ suravarya manyate karomy ṛtaṃ tan na bhavet pralambhanaṃ padaṃ tṛtīyaṃ kuru śīrṣṇi me nijam",
+    "sanskrit": "भ्प्_०८.२२.००२ श्रीबलिरुवाच यद्य् उत्तमश्लोक भवान् ममेरितं वचो व्यलीकं सुरवर्य मन्यते करोम्य् ऋतं तन् न भवेत् प्रलम्भनं पदं तृतीयं कुरु शीर्ष्णि मे निजम्",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Bhagavatam_cleaned_with_devanagari.csv",
+    "sha256": "0f9b4a23ab4ae512fb97dea0559d9379a9c47924854c6652473ac712cd2082f8"
+  },
+  {
+    "id": "matsya",
+    "record": 7244,
+    "iast": "so 'nudhyātastato rājñā prādurāsīn mahārṇave ekaśṛṅgadharo matsyo haimo niyutayojanaḥ",
+    "sanskrit": "सो ऽनुध्यातस्ततो राज्ञा प्रादुरासीन् महार्णवे एकशृङ्गधरो मत्स्यो हैमो नियुतयोजनः",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Bhagavatam_cleaned_with_devanagari.csv",
+    "sha256": "0f9b4a23ab4ae512fb97dea0559d9379a9c47924854c6652473ac712cd2082f8"
+  },
+  {
+    "id": "kaliya",
+    "record": 9006,
+    "iast": "bhp_10.16.060 śrī-śuka uvāca ity ākarṇya vacaḥ prāha bhagavān kārya-mānuṣaḥ nātra stheyaṃ tvayā sarpa samudraṃ yāhi mā ciram sva-jñāty-apatya-dārāḍhyo go-nṛbhir bhujyate nadī",
+    "sanskrit": "भ्प्_१०.१६.०६० श्री-शुक उवाच इत्य् आकर्ण्य वचः प्राह भगवान् कार्य-मानुषः नात्र स्थेयं त्वया सर्प समुद्रं याहि मा चिरम् स्व-ज्ञात्य्-अपत्य-दाराढ्यो गो-नृभिर् भुज्यते नदी",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Bhagavatam_cleaned_with_devanagari.csv",
+    "sha256": "0f9b4a23ab4ae512fb97dea0559d9379a9c47924854c6652473ac712cd2082f8"
+  },
+  {
+    "id": "govardhana",
+    "record": 9302,
+    "iast": "ity uktvaikena hastena kṛtvā govardhanācalam dadhāra līlayā viṣṇuś chatrākam iva bālakaḥ",
+    "sanskrit": "इत्य् उक्त्वैकेन हस्तेन कृत्वा गोवर्धनाचलम् दधार लीलया विष्णुश् छत्राकम् इव बालकः",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Bhagavatam_cleaned_with_devanagari.csv",
+    "sha256": "0f9b4a23ab4ae512fb97dea0559d9379a9c47924854c6652473ac712cd2082f8"
+  },
+  {
+    "id": "earth",
+    "record": 34,
+    "iast": "tataḥ samutkṣipya dharāṃ svadaṃṣṭrayā mahāvarāhaḥ sphuṭapadmalocanaḥ rasātalād utpalapatrasaṃnibhaḥ samutthito nīla ivācalo mahān",
+    "sanskrit": "ततः समुत्क्षिप्य धरां स्वदंष्ट्रया महावराहः स्फुटपद्मलोचनः रसातलाद् उत्पलपत्रसंनिभः समुत्थितो नील इवाचलो महान्",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Vishnupurana_cleaned_with_devanagari.csv",
+    "sha256": "13e171f56c344e6489907dbef3accdb01927d8eed42d168df4cac79d0d13e21d"
+  },
+  {
+    "id": "churning",
+    "record": 46,
+    "iast": "rūpeṇānyena devānāṃ madhye cakragadādharaḥ cakarṣa nāgarājānaṃ daityamadhye 'pareṇa ca",
+    "sanskrit": "रूपेणान्येन देवानां मध्ये चक्रगदाधरः चकर्ष नागराजानं दैत्यमध्ये ऽपरेण च",
+    "url": "https://huggingface.co/datasets/dataspoof/Puranas-dataset/blob/b923557/Vishnupurana_cleaned_with_devanagari.csv",
+    "sha256": "13e171f56c344e6489907dbef3accdb01927d8eed42d168df4cac79d0d13e21d"
+  }
+]
