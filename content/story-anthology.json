@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "ramayana-1-1",
+    "book": "Ramayana",
+    "title": "How Valmiki Found His Verse",
+    "hook": "A question to Narada and a cry of grief beside a river lead Valmiki to a new form of poetry.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Cantos 1–2",
+    "href": "/epics/ramayana-1/1",
+    "range": [
+      1,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ramayana-1-4",
+    "book": "Ramayana",
+    "title": "The Two Singers",
+    "hook": "Two young singers learn the poem and bring the story of Rama before Rama himself.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Canto 4",
+    "href": "/epics/ramayana-1/4",
+    "range": [
+      1,
+      4,
+      4
+    ]
+  },
+  {
+    "id": "ramayana-1-9",
+    "book": "Ramayana",
+    "title": "The Sage Who Had Never Seen a City",
+    "hook": "A kingdom in need of rain seeks Rishyasringa, a young ascetic raised far from its court.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Cantos 9–11",
+    "href": "/epics/ramayana-1/9",
+    "range": [
+      1,
+      9,
+      11
+    ]
+  },
+  {
+    "id": "ramayana-1-14",
+    "book": "Ramayana",
+    "title": "The Cup from the Fire",
+    "hook": "A king hopes for children while the gods seek relief from Ravana. An offering at the fire joins their stories.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Cantos 14–16",
+    "href": "/epics/ramayana-1/14",
+    "range": [
+      1,
+      14,
+      16
+    ]
+  },
+  {
+    "id": "ramayana-1-19",
+    "book": "Ramayana",
+    "title": "Four Sons for Ayodhya",
+    "hook": "After a long wait, the palace celebrates four births and watches four very different princes grow.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Canto 19",
+    "href": "/epics/ramayana-1/19",
+    "range": [
+      1,
+      19,
+      19
+    ]
+  },
+  {
+    "id": "ramayana-1-20",
+    "book": "Ramayana",
+    "title": "A Sage Asks for Rama",
+    "hook": "Vishvamitra asks for the young prince’s help. Dasharatha offers his own army instead.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Cantos 20–23",
+    "href": "/epics/ramayana-1/20",
+    "range": [
+      1,
+      20,
+      23
+    ]
+  },
+  {
+    "id": "ramayana-1-24",
+    "book": "Ramayana",
+    "title": "Lessons beside the Sarayu",
+    "hook": "On their first journey away from home, the princes trade their palace beds for a riverbank and a sage’s instruction.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Cantos 24–25",
+    "href": "/epics/ramayana-1/24",
+    "range": [
+      1,
+      24,
+      25
+    ]
+  },
+  {
+    "id": "ramayana-1-26",
+    "book": "Ramayana",
+    "title": "Tataka’s Forest",
+    "hook": "A once fruitful country has fallen silent. Vishvamitra explains its past before Rama meets the being who haunts it.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Cantos 26–28",
+    "href": "/epics/ramayana-1/26",
+    "range": [
+      1,
+      26,
+      28
+    ]
+  },
+  {
+    "id": "ramayana-1-29",
+    "book": "Ramayana",
+    "title": "The Gifts That Answer a Summons",
+    "hook": "Personified celestial powers come to Rama, who must learn how to dismiss them as well as call on them.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Cantos 29–30",
+    "href": "/epics/ramayana-1/29",
+    "range": [
+      1,
+      29,
+      30
+    ]
+  },
+  {
+    "id": "ramayana-1-31",
+    "book": "Ramayana",
+    "title": "Six Nights at the Hermitage",
+    "hook": "While Vishvamitra observes his vow of silence, the two brothers keep watch over the sacred fire.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Cantos 31–32",
+    "href": "/epics/ramayana-1/31",
+    "range": [
+      1,
+      31,
+      32
+    ]
+  },
+  {
+    "id": "ramayana-1-37",
+    "book": "Ramayana",
+    "title": "Sagara’s Missing Horse",
+    "hook": "A vanished sacrificial horse sends a king’s sons digging through the earth until they reach the sage Kapila.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Cantos 37–40",
+    "href": "/epics/ramayana-1/37",
+    "range": [
+      1,
+      37,
+      40
+    ]
+  },
+  {
+    "id": "ramayana-1-41",
+    "book": "Ramayana",
+    "title": "Bhagiratha Brings the River Down",
+    "hook": "Bhagiratha seeks water for his ancestors. Winning Ganga’s descent leaves another problem: who can bear her fall?",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Cantos 41–42",
+    "href": "/epics/ramayana-1/41",
+    "range": [
+      1,
+      41,
+      42
+    ],
+    "painting": "ramayana-1-41.webp",
+    "alt": "Bhagiratha kneels on a stone mountainside as goddess Ganga descends as a silver stream from the heavens into Shiva’s matted hair, water flowing to the landscape below"
+  },
+  {
+    "id": "ramayana-1-43",
+    "book": "Ramayana",
+    "title": "The Quest for the Nectar",
+    "hook": "Gods and asuras set a mountain turning in the sea in the ancient story Vishvamitra tells the princes.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Canto 43",
+    "href": "/epics/ramayana-1/43",
+    "range": [
+      1,
+      43,
+      43
+    ]
+  },
+  {
+    "id": "ramayana-1-46",
+    "book": "Ramayana",
+    "title": "Ahalya Welcomes a Guest",
+    "hook": "In an abandoned hermitage a long separation ends when Rama arrives and Ahalya can once again receive a guest.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Cantos 46–47",
+    "href": "/epics/ramayana-1/46",
+    "range": [
+      1,
+      46,
+      47
+    ]
+  },
+  {
+    "id": "ramayana-1-50",
+    "book": "Ramayana",
+    "title": "The Cow at Vasishtha’s Hermitage",
+    "hook": "A sage feeds an entire royal company. The king wants to take away the extraordinary cow who made the feast possible.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Cantos 50–52",
+    "href": "/epics/ramayana-1/50",
+    "range": [
+      1,
+      50,
+      52
+    ]
+  },
+  {
+    "id": "ramayana-1-55",
+    "book": "Ramayana",
+    "title": "Trishanku between Two Worlds",
+    "hook": "Denied entry into heaven, a king hangs between earth and sky as Vishvamitra challenges the gods.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Cantos 55–58",
+    "href": "/epics/ramayana-1/55",
+    "range": [
+      1,
+      55,
+      58
+    ]
+  },
+  {
+    "id": "ramayana-1-59",
+    "book": "Ramayana",
+    "title": "The Boy at the Sacrifice",
+    "hook": "A king searches for a substitute offering. On the journey, the boy chosen for the rite asks Vishvamitra for help.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Cantos 59–60",
+    "href": "/epics/ramayana-1/59",
+    "range": [
+      1,
+      59,
+      60
+    ]
+  },
+  {
+    "id": "ramayana-1-61",
+    "book": "Ramayana",
+    "title": "The Long Road to Becoming a Sage",
+    "hook": "Vishvamitra discovers how easily desire and anger can undo years of hard-won discipline.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Cantos 61–63",
+    "href": "/epics/ramayana-1/61",
+    "range": [
+      1,
+      61,
+      63
+    ]
+  },
+  {
+    "id": "ramayana-1-64",
+    "book": "Ramayana",
+    "title": "The Bow in Janaka’s Palace",
+    "hook": "Janaka has a condition for Sita’s marriage. Rama asks to see the bow that the assembled rulers could barely move.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 1 · Cantos 64–65",
+    "href": "/epics/ramayana-1/64",
+    "range": [
+      1,
+      64,
+      65
+    ]
+  },
+  {
+    "id": "ramayana-2-1",
+    "book": "Ramayana",
+    "title": "The Heir Before the Assembly",
+    "hook": "Dasharatha puts his choice of an heir before the people and asks them to speak their minds.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 2 · Cantos 1–3",
+    "href": "/epics/ramayana-2/1",
+    "range": [
+      2,
+      1,
+      3
+    ]
+  },
+  {
+    "id": "ramayana-2-7",
+    "book": "Ramayana",
+    "title": "The Two Promises Kaikeyi Calls In",
+    "hook": "The city prepares to crown Rama. Inside the palace, Manthara reminds Kaikeyi of two promises the king must keep.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 2 · Cantos 7–11",
+    "href": "/epics/ramayana-2/7",
+    "range": [
+      2,
+      7,
+      11
+    ]
+  },
+  {
+    "id": "ramayana-2-18",
+    "book": "Ramayana",
+    "title": "The Prince Accepts Exile",
+    "hook": "Rama enters expecting to hear from his father. Instead, Kaikeyi tells him what the king owes her.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 2 · Cantos 18–19",
+    "href": "/epics/ramayana-2/18",
+    "range": [
+      2,
+      18,
+      19
+    ]
+  },
+  {
+    "id": "ramayana-2-26",
+    "book": "Ramayana",
+    "title": "Sita Chooses the Forest",
+    "hook": "Rama describes the dangers ahead. Sita has a different idea about where she belongs.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 2 · Cantos 26–30",
+    "href": "/epics/ramayana-2/26",
+    "range": [
+      2,
+      26,
+      30
+    ]
+  },
+  {
+    "id": "ramayana-2-31",
+    "book": "Ramayana",
+    "title": "Lakshmana Asks to Go",
+    "hook": "Lakshmana asks to share the exile. Before leaving, the brothers turn to the people who depended upon them in Ayodhya.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 2 · Cantos 31–32",
+    "href": "/epics/ramayana-2/31",
+    "range": [
+      2,
+      31,
+      32
+    ]
+  },
+  {
+    "id": "ramayana-2-37",
+    "book": "Ramayana",
+    "title": "The Clothes of Bark",
+    "hook": "The garments meant for exile are brought into the palace. When Sita tries to put hers on, the court can no longer remain silent.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 2 · Canto 37",
+    "href": "/epics/ramayana-2/37",
+    "range": [
+      2,
+      37,
+      37
+    ]
+  },
+  {
+    "id": "ramayana-2-45",
+    "book": "Ramayana",
+    "title": "The Citizens beside the Tamasa",
+    "hook": "The people follow Rama out of the city. When they wake beside the river, his chariot has gone.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 2 · Cantos 45–47",
+    "href": "/epics/ramayana-2/45",
+    "range": [
+      2,
+      45,
+      47
+    ]
+  },
+  {
+    "id": "ramayana-2-50",
+    "book": "Ramayana",
+    "title": "Guha Helps the Exiles Cross",
+    "hook": "A forest king offers hospitality, a boat and his friendship as the exiles reach the Ganga.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 2 · Cantos 50–52",
+    "href": "/epics/ramayana-2/50",
+    "range": [
+      2,
+      50,
+      52
+    ]
+  },
+  {
+    "id": "ramayana-2-54",
+    "book": "Ramayana",
+    "title": "Finding a Home at Chitrakuta",
+    "hook": "Bharadvaja points the travellers toward a mountain where they can live. They still have a river to cross and a house to build.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 2 · Cantos 54–56",
+    "href": "/epics/ramayana-2/54",
+    "range": [
+      2,
+      54,
+      56
+    ]
+  },
+  {
+    "id": "ramayana-2-63",
+    "book": "Ramayana",
+    "title": "The Sound at the Water’s Edge",
+    "hook": "Dasharatha recalls the night when he mistook the sound of a vessel filling for an animal drinking.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 2 · Cantos 63–64",
+    "href": "/epics/ramayana-2/63",
+    "range": [
+      2,
+      63,
+      64
+    ]
+  },
+  {
+    "id": "ramayana-2-69",
+    "book": "Ramayana",
+    "title": "Bharata Returns to a Silent City",
+    "hook": "An ominous dream follows Bharata home. The empty streets give him the first sign of what has happened.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 2 · Cantos 69–73",
+    "href": "/epics/ramayana-2/69",
+    "range": [
+      2,
+      69,
+      73
+    ]
+  },
+  {
+    "id": "ramayana-2-84",
+    "book": "Ramayana",
+    "title": "Why Has Bharata Brought an Army?",
+    "hook": "Guha sees soldiers approaching the river and fears for Rama. He must discover what Bharata intends.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 2 · Cantos 84–86",
+    "href": "/epics/ramayana-2/84",
+    "range": [
+      2,
+      84,
+      86
+    ]
+  },
+  {
+    "id": "ramayana-2-96",
+    "book": "Ramayana",
+    "title": "Dust on the Road to Chitrakuta",
+    "hook": "An approaching army alarms Lakshmana. Rama asks him to reconsider what he thinks he knows about their brother.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 2 · Cantos 96–100",
+    "href": "/epics/ramayana-2/96",
+    "range": [
+      2,
+      96,
+      100
+    ]
+  },
+  {
+    "id": "ramayana-2-111",
+    "book": "Ramayana",
+    "title": "The Sandals on the Throne",
+    "hook": "Unable to persuade Rama to return, Bharata asks for something he can carry back to govern in his brother’s name.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 2 · Cantos 111–115",
+    "href": "/epics/ramayana-2/111",
+    "range": [
+      2,
+      111,
+      115
+    ],
+    "painting": "ramayana-2-111.webp",
+    "alt": "Bharata reverently accepts Rama’s simple wooden sandals at a woodland hermitage. Brothers sit facing each other; the pair of sandals is at the center"
+  },
+  {
+    "id": "ramayana-2-117",
+    "book": "Ramayana",
+    "title": "Anasuya’s Gifts for Sita",
+    "hook": "At a forest hermitage an older woman welcomes Sita, who tells her how she came to marry Rama.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 2 · Cantos 117–118",
+    "href": "/epics/ramayana-2/117",
+    "range": [
+      2,
+      117,
+      118
+    ]
+  },
+  {
+    "id": "ramayana-3-2",
+    "book": "Ramayana",
+    "title": "Viradha’s Release",
+    "hook": "A forest encounter with Viradha takes an unexpected turn when ordinary weapons fail against him.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 3 · Cantos 2–4",
+    "href": "/epics/ramayana-3/2",
+    "range": [
+      3,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "ramayana-3-5",
+    "book": "Ramayana",
+    "title": "Sharabhanga Waits for Rama",
+    "hook": "A sage delays his departure from the world until he has welcomed a particular guest.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 3 · Canto 5",
+    "href": "/epics/ramayana-3/5",
+    "range": [
+      3,
+      5,
+      5
+    ]
+  },
+  {
+    "id": "ramayana-3-11",
+    "book": "Ramayana",
+    "title": "A Gift from Agastya",
+    "hook": "The brothers visit Agastya, who gives Rama a bow and directions to a place beside the Godavari.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 3 · Cantos 11–13",
+    "href": "/epics/ramayana-3/11",
+    "range": [
+      3,
+      11,
+      13
+    ]
+  },
+  {
+    "id": "ramayana-3-14",
+    "book": "Ramayana",
+    "title": "Jatayu Offers His Protection",
+    "hook": "A great bird knows the princes’ father. He offers to watch over Sita near their new home.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 3 · Cantos 14–15",
+    "href": "/epics/ramayana-3/14",
+    "range": [
+      3,
+      14,
+      15
+    ]
+  },
+  {
+    "id": "ramayana-3-17",
+    "book": "Ramayana",
+    "title": "Shurpanakha Goes to Khara",
+    "hook": "An encounter at Panchavati sends Shurpanakha to her brother and draws a band of warriors to Rama’s hut.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 3 · Cantos 17–20",
+    "href": "/epics/ramayana-3/17",
+    "range": [
+      3,
+      17,
+      20
+    ]
+  },
+  {
+    "id": "ramayana-3-25",
+    "book": "Ramayana",
+    "title": "Khara’s Last Challenge",
+    "hook": "With the hermitage under threat, Rama faces the army that has gathered around Khara.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 3 · Cantos 25–30",
+    "href": "/epics/ramayana-3/25",
+    "range": [
+      3,
+      25,
+      30
+    ]
+  },
+  {
+    "id": "ramayana-3-35",
+    "book": "Ramayana",
+    "title": "Maricha’s Warning",
+    "hook": "Ravana seeks a partner in deception. Maricha knows more about Rama than the king wants to hear.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 3 · Cantos 35–42",
+    "href": "/epics/ramayana-3/35",
+    "range": [
+      3,
+      35,
+      42
+    ]
+  },
+  {
+    "id": "ramayana-3-43",
+    "book": "Ramayana",
+    "title": "The Golden Deer and the Borrowed Voice",
+    "hook": "A glittering deer lures Rama away. Then a cry from the trees draws Lakshmana into an impossible choice.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 3 · Cantos 43–45",
+    "href": "/epics/ramayana-3/43",
+    "range": [
+      3,
+      43,
+      45
+    ]
+  },
+  {
+    "id": "ramayana-3-46",
+    "book": "Ramayana",
+    "title": "A Stranger at the Hermitage",
+    "hook": "Sita receives a wandering guest. Hospitality turns to alarm when he reveals his identity.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 3 · Cantos 46–49",
+    "href": "/epics/ramayana-3/46",
+    "range": [
+      3,
+      46,
+      49
+    ]
+  },
+  {
+    "id": "ramayana-3-50",
+    "book": "Ramayana",
+    "title": "Jatayu Stops the Chariot",
+    "hook": "The old vulture sees Sita being carried away and challenges a king whose strength far exceeds his own.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 3 · Cantos 50–52",
+    "href": "/epics/ramayana-3/50",
+    "range": [
+      3,
+      50,
+      52
+    ]
+  },
+  {
+    "id": "ramayana-3-68",
+    "book": "Ramayana",
+    "title": "Jatayu’s Last Message",
+    "hook": "Following the trail of the abduction, the brothers find the one witness still able to tell them what happened.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 3 · Cantos 68–69",
+    "href": "/epics/ramayana-3/68",
+    "range": [
+      3,
+      68,
+      69
+    ]
+  },
+  {
+    "id": "ramayana-4-2",
+    "book": "Ramayana",
+    "title": "Hanuman Introduces Two Strangers",
+    "hook": "Sugriva fears the armed men below his hill. Hanuman goes to listen before deciding whether they are enemies.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 4 · Cantos 2–5",
+    "href": "/epics/ramayana-4/2",
+    "range": [
+      4,
+      2,
+      5
+    ]
+  },
+  {
+    "id": "ramayana-4-6",
+    "book": "Ramayana",
+    "title": "The Jewels from the Sky",
+    "hook": "Sugriva brings out a bundle dropped by a captive woman. Rama asks Lakshmana what he recognizes.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 4 · Cantos 6–8",
+    "href": "/epics/ramayana-4/6",
+    "range": [
+      4,
+      6,
+      8
+    ]
+  },
+  {
+    "id": "ramayana-4-9",
+    "book": "Ramayana",
+    "title": "The Cave That Divided Two Brothers",
+    "hook": "Sugriva tells how a blocked cave and a long silence turned a loyal brother into a suspected usurper.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 4 · Cantos 9–10",
+    "href": "/epics/ramayana-4/9",
+    "range": [
+      4,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "ramayana-4-11",
+    "book": "Ramayana",
+    "title": "The Seven Trees",
+    "hook": "Before he will risk another meeting with Vali, Sugriva asks Rama for a sign of his strength.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 4 · Cantos 11–12",
+    "href": "/epics/ramayana-4/11",
+    "range": [
+      4,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "ramayana-4-14",
+    "book": "Ramayana",
+    "title": "Tara’s Warning to Vali",
+    "hook": "A familiar challenge rings outside Kishkindha. Tara hears something different in it this time.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 4 · Cantos 14–16",
+    "href": "/epics/ramayana-4/14",
+    "range": [
+      4,
+      14,
+      16
+    ]
+  },
+  {
+    "id": "ramayana-4-24",
+    "book": "Ramayana",
+    "title": "A Crown for Sugriva",
+    "hook": "After Vali’s death the survivors must bury a king, care for his son and decide who will govern.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 4 · Cantos 24–26",
+    "href": "/epics/ramayana-4/24",
+    "range": [
+      4,
+      24,
+      26
+    ]
+  },
+  {
+    "id": "ramayana-4-33",
+    "book": "Ramayana",
+    "title": "Tara Receives Lakshmana",
+    "hook": "Lakshmana arrives furious at a broken promise. Tara meets him before he can confront Sugriva.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 4 · Cantos 33–36",
+    "href": "/epics/ramayana-4/33",
+    "range": [
+      4,
+      33,
+      36
+    ]
+  },
+  {
+    "id": "ramayana-4-40",
+    "book": "Ramayana",
+    "title": "Rama Entrusts His Ring",
+    "hook": "Search parties receive their directions. Rama places a small token in the hands of the messenger he trusts.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 4 · Cantos 40–44",
+    "href": "/epics/ramayana-4/40",
+    "range": [
+      4,
+      40,
+      44
+    ]
+  },
+  {
+    "id": "ramayana-4-50",
+    "book": "Ramayana",
+    "title": "The Woman in the Enchanted Cave",
+    "hook": "Hungry searchers enter a cavern of wonders, only to learn that finding the exit takes another kind of help.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 4 · Cantos 50–52",
+    "href": "/epics/ramayana-4/50",
+    "range": [
+      4,
+      50,
+      52
+    ]
+  },
+  {
+    "id": "ramayana-4-56",
+    "book": "Ramayana",
+    "title": "Sampati Hears His Brother’s Name",
+    "hook": "A vulture approaches the exhausted search party. Hearing the name Jatayu changes what he does next.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 4 · Cantos 56–58",
+    "href": "/epics/ramayana-4/56",
+    "range": [
+      4,
+      56,
+      58
+    ]
+  },
+  {
+    "id": "ramayana-4-64",
+    "book": "Ramayana",
+    "title": "Jambavan Reminds Hanuman",
+    "hook": "At the edge of the sea the searchers measure an impossible distance. Jambavan turns to the one who has remained silent.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 4 · Cantos 64–67",
+    "href": "/epics/ramayana-4/64",
+    "range": [
+      4,
+      64,
+      67
+    ]
+  },
+  {
+    "id": "ramayana-5-1",
+    "book": "Ramayana",
+    "title": "Hanuman Crosses the Ocean",
+    "hook": "On his flight to Lanka, Hanuman must decide when to accept a welcome, when to outwit a challenger and when to press on.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 5 · Canto 1",
+    "href": "/epics/ramayana-5/1",
+    "range": [
+      5,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "ramayana-5-2",
+    "book": "Ramayana",
+    "title": "The Guardian at Lanka’s Gate",
+    "hook": "Hanuman reaches the island under cover of darkness, but the city itself has a guardian.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 5 · Cantos 2–3",
+    "href": "/epics/ramayana-5/2",
+    "range": [
+      5,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "ramayana-5-12",
+    "book": "Ramayana",
+    "title": "Sita beneath the Ashoka Trees",
+    "hook": "Nearly ready to abandon his search, Hanuman turns to a grove he has yet to explore.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 5 · Cantos 12–15",
+    "href": "/epics/ramayana-5/12",
+    "range": [
+      5,
+      12,
+      15
+    ]
+  },
+  {
+    "id": "ramayana-5-26",
+    "book": "Ramayana",
+    "title": "Trijata Tells Her Dream",
+    "hook": "While Sita’s guards threaten her, one of their own describes a dream that reverses their fortunes.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 5 · Canto 26",
+    "href": "/epics/ramayana-5/26",
+    "range": [
+      5,
+      26,
+      26
+    ]
+  },
+  {
+    "id": "ramayana-5-27",
+    "book": "Ramayana",
+    "title": "A Ring in the Ashoka Grove",
+    "hook": "Speaking too suddenly could frighten Sita. Hanuman chooses his words before showing the token from Rama.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 5 · Cantos 27–33",
+    "href": "/epics/ramayana-5/27",
+    "range": [
+      5,
+      27,
+      33
+    ]
+  },
+  {
+    "id": "ramayana-5-34",
+    "book": "Ramayana",
+    "title": "Sita Sends a Jewel Home",
+    "hook": "A messenger who arrived with a ring prepares to leave with a jewel and a private memory for Rama.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 5 · Cantos 34–35",
+    "href": "/epics/ramayana-5/34",
+    "range": [
+      5,
+      34,
+      35
+    ]
+  },
+  {
+    "id": "ramayana-5-43",
+    "book": "Ramayana",
+    "title": "An Envoy Before Ravana",
+    "hook": "Taken into the king’s court, Hanuman delivers his message. Vibhishana asks what treatment a messenger may receive.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 5 · Cantos 43–47",
+    "href": "/epics/ramayana-5/43",
+    "range": [
+      5,
+      43,
+      47
+    ]
+  },
+  {
+    "id": "ramayana-5-48",
+    "book": "Ramayana",
+    "title": "Fire Runs Across the Rooftops",
+    "hook": "A punishment intended for Hanuman spreads across Lanka. In the aftermath his first concern is Sita.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 5 · Cantos 48–50",
+    "href": "/epics/ramayana-5/48",
+    "range": [
+      5,
+      48,
+      50
+    ]
+  },
+  {
+    "id": "ramayana-5-52",
+    "book": "Ramayana",
+    "title": "The Messengers in the Honey Grove",
+    "hook": "On their return the searchers celebrate so wildly that their behaviour announces success before they can give their report.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 5 · Cantos 52–55",
+    "href": "/epics/ramayana-5/52",
+    "range": [
+      5,
+      52,
+      55
+    ]
+  },
+  {
+    "id": "ramayana-6-9",
+    "book": "Ramayana",
+    "title": "Vibhishana Leaves the Court",
+    "hook": "Ravana’s brother argues for returning Sita. When counsel fails, he leaves the city whose safety he had hoped to secure.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 6 · Cantos 9–17",
+    "href": "/epics/ramayana-6/9",
+    "range": [
+      6,
+      9,
+      17
+    ]
+  },
+  {
+    "id": "ramayana-6-18",
+    "book": "Ramayana",
+    "title": "Shelter for a Former Enemy",
+    "hook": "Rama’s allies distrust the newcomer from Lanka. Rama must decide what it means to grant refuge.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 6 · Cantos 18–19",
+    "href": "/epics/ramayana-6/18",
+    "range": [
+      6,
+      18,
+      19
+    ]
+  },
+  {
+    "id": "ramayana-6-21",
+    "book": "Ramayana",
+    "title": "A Path across the Sea",
+    "hook": "When the sea lies between the army and Lanka, Rama demands an answer and the vanaras begin to build.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 6 · Cantos 21–22",
+    "href": "/epics/ramayana-6/21",
+    "range": [
+      6,
+      21,
+      22
+    ]
+  },
+  {
+    "id": "ramayana-6-31",
+    "book": "Ramayana",
+    "title": "The Illusion Shown to Sita",
+    "hook": "Ravana brings Sita what appears to be proof of Rama’s death. Sarama helps her understand what she has seen.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 6 · Cantos 31–34",
+    "href": "/epics/ramayana-6/31",
+    "range": [
+      6,
+      31,
+      34
+    ]
+  },
+  {
+    "id": "ramayana-6-45",
+    "book": "Ramayana",
+    "title": "The Brothers Bound by Serpents",
+    "hook": "Indrajit leaves the brothers helpless. Their friends keep watch until an unexpected arrival breaks the spell.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 6 · Cantos 45–50",
+    "href": "/epics/ramayana-6/45",
+    "range": [
+      6,
+      45,
+      50
+    ]
+  },
+  {
+    "id": "ramayana-6-56",
+    "book": "Ramayana",
+    "title": "Waking Kumbhakarna",
+    "hook": "Lanka wakes its greatest sleeper. Kumbhakarna sees the folly of his brother’s choices and goes out to meet their consequences.",
+    "edition": "Ralph T. H. Griffith · English verse",
+    "reference": "Book 6 · Cantos 56–63",
+    "href": "/epics/ramayana-6/56",
+    "range": [
+      6,
+      56,
+      63
+    ]
+  },
+  {
+    "id": "vishnu-1-1",
+    "book": "Vishnu Purana",
+    "title": "The Sacrifice Parashara Stopped",
+    "hook": "When Parashara learned how his father had died, he prepared a rite against the entire race of rakshasas.",
+    "body": "When Parashara learned how his father had died, he prepared a rite against the entire race of rakshasas. As they fell into the fire, his grandfather Vasishtha spoke to him. Was the death of one man a reason to punish beings who had taken no part in it? Parashara let the rite come to an end. Pulastya came to the young sage and blessed the restraint that had made him stop.",
+    "reference": "Book 1 · Chapter 1",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=85"
+  },
+  {
+    "id": "vishnu-1-13",
+    "book": "Vishnu Purana",
+    "title": "Prithu Follows the Earth",
+    "hook": "After Vena’s death, people could find little to eat.",
+    "body": "After Vena’s death, people could find little to eat. The earth, holding back her produce, took the shape of a cow and fled before the new king Prithu. When he caught up, she asked how anyone could live if he destroyed the very ground that sustained them. King and earth reached an agreement. The pursuit ended with the earth yielding nourishment like milk.",
+    "reference": "Book 1 · Chapter 13",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=171"
+  },
+  {
+    "id": "vishnu-1-14",
+    "book": "Vishnu Purana",
+    "title": "Ten Brothers Enter the Sea",
+    "hook": "Prachinabarhis asked his ten sons to help people the world.",
+    "body": "Prachinabarhis asked his ten sons to help people the world. The brothers, the Prachetasas, first asked how they could carry out such a charge. Their father directed them to worship Vishnu. Together they went down into the sea and remained in devotion until Vishnu appeared and granted their wish. Time above the water, meanwhile, had not stood still.",
+    "reference": "Book 1 · Chapter 14",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=178"
+  },
+  {
+    "id": "vishnu-1-15",
+    "book": "Vishnu Purana",
+    "title": "The Forest That Grew in Their Absence",
+    "hook": "When the Prachetasas emerged from the sea, the trees had spread until little open land remained.",
+    "body": "When the Prachetasas emerged from the sea, the trees had spread until little open land remained. In anger the brothers sent out wind and fire to clear them. Soma intervened before the forest was utterly consumed. He brought forward Marisha, who had grown up under the trees’ protection. A marriage bound the brothers to the very forest they had been destroying.",
+    "reference": "Book 1 · Chapter 15",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=182"
+  },
+  {
+    "id": "vishnu-1-17",
+    "book": "Vishnu Purana",
+    "title": "What Prahlada Learned at School",
+    "hook": "Hiranyakashipu welcomed his son back from his lessons and asked what he had learned best.",
+    "body": "Hiranyakashipu welcomed his son back from his lessons and asked what he had learned best. Prahlada answered by praising Vishnu. The king blamed the teachers, but they insisted they had taught the boy no such thing. Father and son were in the same room, speaking about the same education, yet each recognized a different authority.",
+    "reference": "Book 1 · Chapter 17",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=196"
+  },
+  {
+    "id": "vishnu-1-19",
+    "book": "Vishnu Purana",
+    "title": "Prahlada beneath the Waves",
+    "hook": "The king’s servants bound Prahlada and cast him into the sea.",
+    "body": "The king’s servants bound Prahlada and cast him into the sea. They heaped up rocks to keep him there. Under the water the boy continued the worship his father had tried to silence. As his attention rested on Vishnu, the bonds fell away. The stones that should have held him down could no longer keep him there.",
+    "reference": "Book 1 · Chapter 19",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=205"
+  },
+  {
+    "id": "vishnu-1-20",
+    "book": "Vishnu Purana",
+    "title": "Prahlada Asks for His Father",
+    "hook": "Given the chance to ask Vishnu for a boon, Prahlada asked that his devotion should endure.",
+    "body": "Given the chance to ask Vishnu for a boon, Prahlada asked that his devotion should endure. He also remembered the man who had tried to kill him. He asked that his father be forgiven the wrong done out of anger. Back at the palace, Hiranyakashipu received his son with an embrace.",
+    "reference": "Book 1 · Chapter 20",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=210"
+  },
+  {
+    "id": "vishnu-4-3",
+    "book": "Vishnu Purana",
+    "title": "Narmada Leads a King Below the Earth",
+    "hook": "The serpent people had lost their realm to the Gandharvas.",
+    "body": "The serpent people had lost their realm to the Gandharvas. They sought a champion and sent Narmada to bring Purukutsa to their aid. She led the king down into the world beneath the earth. There, strengthened by Vishnu, he overcame their enemies. The serpents remembered the river who had brought their rescuer to them.",
+    "reference": "Book 4 · Chapter 3",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=402"
+  },
+  {
+    "id": "vishnu-4-4",
+    "book": "Vishnu Purana",
+    "title": "The Horse beside Kapila",
+    "hook": "Sagara’s sons went in search of a missing sacrificial horse.",
+    "body": "Sagara’s sons went in search of a missing sacrificial horse. They dug through the earth until they came upon it near the sage Kapila. Taking proximity for proof of theft, they rushed at him and were reduced to ashes. A later visitor, their kinsman Anshuman, approached with reverence and recovered the horse.",
+    "reference": "Book 4 · Chapter 4",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=409"
+  },
+  {
+    "id": "vishnu-4-5",
+    "book": "Vishnu Purana",
+    "title": "A King Who Would Not Return to His Body",
+    "hook": "Nimi began a sacrifice while Vasishtha was attending another rite.",
+    "body": "Nimi began a sacrifice while Vasishtha was attending another rite. Their dispute left the king without his body. When the gods offered to restore him, Nimi chose another dwelling: the eyes of living beings. The telling connects his presence with the brief closing of the eyelids. His people still needed a successor, and from the body they brought forth Janaka.",
+    "reference": "Book 4 · Chapter 5",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=419"
+  },
+  {
+    "id": "vishnu-4-9",
+    "book": "Vishnu Purana",
+    "title": "Raji Borrows Indra’s Throne",
+    "hook": "Both sides in a conflict wanted Raji as their champion.",
+    "body": "Both sides in a conflict wanted Raji as their champion. He asked what kingship would follow a victory. The gods accepted his condition, and his strength secured their success. Afterward Indra approached him with the deference of a son. Raji yielded the throne, but the question of who had earned it would return with his heirs.",
+    "reference": "Book 4 · Chapter 9",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=441"
+  },
+  {
+    "id": "vishnu-4-10",
+    "book": "Vishnu Purana",
+    "title": "The Son Who Lent His Youth",
+    "hook": "Yayati, suddenly old, asked his sons to exchange their youth for his infirmity.",
+    "body": "Yayati, suddenly old, asked his sons to exchange their youth for his infirmity. Puru agreed when the others would not. The king enjoyed a second youth, only to discover that satisfying desire did not exhaust it. In time he gave Puru his youth back and placed the burden and honour of kingship in his hands.",
+    "reference": "Book 4 · Chapter 10",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=443"
+  },
+  {
+    "id": "vishnu-4-13",
+    "book": "Vishnu Purana",
+    "title": "The Missing Syamantaka Jewel",
+    "hook": "When a man wearing the sun-bright jewel failed to return from a hunt, suspicion fell on Krishna.",
+    "body": "When a man wearing the sun-bright jewel failed to return from a hunt, suspicion fell on Krishna. He followed the tracks from a dead hunter to a lion and from the lion to a cave. There he found the jewel in Jambavan’s household. Krishna’s long contest with Jambavan ended in recognition, and the recovered stone could answer the accusation against him.",
+    "reference": "Book 4 · Chapter 13",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=455"
+  },
+  {
+    "id": "vishnu-5-3",
+    "book": "Vishnu Purana",
+    "title": "A Child Carried through the Night",
+    "hook": "Vasudeva carried Devaki’s newborn son toward the cowherd settlement while the city slept.",
+    "body": "Vasudeva carried Devaki’s newborn son toward the cowherd settlement while the city slept. The Yamuna gave him passage. At Yashoda’s bedside he exchanged the boy for a newborn girl and made the journey back. Kansa seized the girl he imagined to be his enemy, but she rose beyond his reach.",
+    "reference": "Book 5 · Chapter 3",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=530"
+  },
+  {
+    "id": "vishnu-5-5",
+    "book": "Vishnu Purana",
+    "title": "The Visitor at the Cradle",
+    "hook": "Putana approached the infant Krishna as though she had come to nurse him.",
+    "body": "Putana approached the infant Krishna as though she had come to nurse him. She had made that ordinary gesture deadly. The child drew out her life along with her milk. When the cowherds found what had happened, their concern was for the little boy, and they gathered around him with prayers for his protection.",
+    "reference": "Book 5 · Chapter 5",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=534"
+  },
+  {
+    "id": "vishnu-5-6",
+    "book": "Vishnu Purana",
+    "title": "Two Trees and a Mortar",
+    "hook": "Yashoda tried to keep Krishna in one place by fastening him to a wooden mortar.",
+    "body": "Yashoda tried to keep Krishna in one place by fastening him to a wooden mortar. He crawled away with it behind him and squeezed between two trees. The child went through; the mortar caught. As he pulled, both trees crashed down. The adults arrived to find their troublesome child alive amid the wreckage.",
+    "reference": "Book 5 · Chapter 6",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=536"
+  },
+  {
+    "id": "vishnu-5-8",
+    "book": "Vishnu Purana",
+    "title": "The Fruit in Dhenuka’s Grove",
+    "hook": "Ripe palm fruit lay in a grove that the cowherd boys were afraid to enter.",
+    "body": "Ripe palm fruit lay in a grove that the cowherd boys were afraid to enter. Balarama shook the trees, drawing out the ass-shaped Dhenuka who guarded them. Dhenuka attacked, and Balarama overcame him. The boys and the cattle could at last enter the place from which fear had kept them.",
+    "reference": "Book 5 · Chapter 8",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=543"
+  },
+  {
+    "id": "vishnu-5-9",
+    "book": "Vishnu Purana",
+    "title": "The Stranger in the Cowherds’ Game",
+    "hook": "Pralamba joined the cowherds disguised as one of the boys.",
+    "body": "Pralamba joined the cowherds disguised as one of the boys. A game required the losers to carry the winners. With Balarama on his back, the stranger ran away from the others and revealed his enormous form. Seeing what was happening, Balarama struck him down and returned to the companions whose play he had interrupted.",
+    "reference": "Book 5 · Chapter 9",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=544"
+  },
+  {
+    "id": "vishnu-5-16",
+    "book": "Vishnu Purana",
+    "title": "The Horse Called Keshin",
+    "hook": "Kamsa sent Keshin against Krishna in the form of a great horse.",
+    "body": "Kamsa sent Keshin against Krishna in the form of a great horse. Its approach threw the herds into confusion. Krishna stood his ground; when the horse opened its mouth, he thrust in his arm, which expanded until the creature could no longer breathe. Narada came to praise Krishna after the danger had passed.",
+    "reference": "Book 5 · Chapter 16",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=562"
+  },
+  {
+    "id": "vishnu-5-18",
+    "book": "Vishnu Purana",
+    "title": "What Akrura Saw in the River",
+    "hook": "On the journey away from the cowherd settlement, Akrura stopped to bathe.",
+    "body": "On the journey away from the cowherd settlement, Akrura stopped to bathe. Beneath the water he saw the divine forms of the brothers he had been driving. He rose and looked toward his chariot: there they still sat. He entered the water again, and the vision returned. His journey to Mathura had acquired a meaning his passengers did not need to explain.",
+    "reference": "Book 5 · Chapter 18",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=566"
+  },
+  {
+    "id": "vishnu-5-19",
+    "book": "Vishnu Purana",
+    "title": "The Garland Maker’s Welcome",
+    "hook": "Krishna and Balarama entered Mathura and came to a garland maker’s house.",
+    "body": "Krishna and Balarama entered Mathura and came to a garland maker’s house. Unlike the royal washerman they had encountered, this man welcomed the strangers and offered them his flowers. Krishna invited him to ask a boon. The simple gift of something made by his own hands became an occasion for a blessing that reached beyond the visit.",
+    "reference": "Book 5 · Chapter 19",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=570"
+  },
+  {
+    "id": "vishnu-5-20",
+    "book": "Vishnu Purana",
+    "title": "Kubja’s Sandal Paste",
+    "hook": "Kubja was carrying fragrant paste for the king when the two brothers met her in the street.",
+    "body": "Kubja was carrying fragrant paste for the king when the two brothers met her in the street. She shared it with them and they adorned themselves. Krishna placed his feet upon hers and gently lifted her by the chin. Her bent body straightened. What had begun as a royal errand ended with an invitation to Krishna to visit her home.",
+    "reference": "Book 5 · Chapter 20",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=572"
+  },
+  {
+    "id": "vishnu-5-21",
+    "book": "Vishnu Purana",
+    "title": "The Teacher’s Lost Son",
+    "hook": "When their studies ended, Krishna and Balarama asked Sandipani what payment he wanted.",
+    "body": "When their studies ended, Krishna and Balarama asked Sandipani what payment he wanted. Their teacher wanted his son, lost at sea. The brothers followed the trail beyond the ocean and into the realm of the dead. They brought the boy back to his family, making their farewell to the teacher a reunion for his household.",
+    "reference": "Book 5 · Chapter 21",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=581"
+  },
+  {
+    "id": "vishnu-5-23",
+    "book": "Vishnu Purana",
+    "title": "The Sleeper in the Cave",
+    "hook": "Kalayavana chased Krishna into a cave and found a man asleep.",
+    "body": "Kalayavana chased Krishna into a cave and found a man asleep. Mistaking the sleeper for the fugitive, he kicked him awake. The man was Muchukunda, whose long rest had been protected by a boon. The first person he looked upon after waking was consumed. Only then did the king discover who had led the pursuer there.",
+    "reference": "Book 5 · Chapter 23",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=584"
+  },
+  {
+    "id": "vishnu-5-26",
+    "book": "Vishnu Purana",
+    "title": "Rukmini Leaves with Krishna",
+    "hook": "Rukmini’s marriage plans had become a matter for rival kings.",
+    "body": "Rukmini’s marriage plans had become a matter for rival kings. Krishna swept her away in his chariot while the assembled warriors gave chase. Her brother Rukmin pursued them and was defeated. Rukmini intervened for his life. Unable to return home on the terms he had sworn, he founded a city of his own.",
+    "reference": "Book 5 · Chapter 26",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=592"
+  },
+  {
+    "id": "vishnu-5-27",
+    "book": "Vishnu Purana",
+    "title": "The Child Found Inside a Fish",
+    "hook": "Sambara stole the infant Pradyumna and threw him into the sea.",
+    "body": "Sambara stole the infant Pradyumna and threw him into the sea. A fish swallowed the child and was itself caught and brought to the household of the very being who had tried to destroy him. Mayavati found him there and raised him. Once grown, Pradyumna learned who he was, overcame Sambara and returned to the parents who had lost him.",
+    "reference": "Book 5 · Chapter 27",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=594"
+  },
+  {
+    "id": "vishnu-5-29",
+    "book": "Vishnu Purana",
+    "title": "The Earth Returns the Earrings",
+    "hook": "Indra came to Krishna with news of Naraka’s depredations, including the loss of Aditi’s earrings.",
+    "body": "Indra came to Krishna with news of Naraka’s depredations, including the loss of Aditi’s earrings. Krishna went to Naraka’s stronghold and overcame him. Earth herself brought back the earrings. The treasures could now be restored, and the captives in the stronghold were free to leave.",
+    "reference": "Book 5 · Chapter 29",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=599"
+  },
+  {
+    "id": "vishnu-5-30",
+    "book": "Vishnu Purana",
+    "title": "A Tree for Satyabhama",
+    "hook": "In Indra’s garden, Satyabhama saw the parijata tree and wanted it for her own courtyard.",
+    "body": "In Indra’s garden, Satyabhama saw the parijata tree and wanted it for her own courtyard. Krishna lifted it, and the removal of a single tree brought the gods into conflict with him. The contest ended with Indra yielding. The tree travelled from the heavenly garden to Dvaraka.",
+    "reference": "Book 5 · Chapters 30–31",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=601"
+  },
+  {
+    "id": "vishnu-5-32",
+    "book": "Vishnu Purana",
+    "title": "Usha Recognizes a Face",
+    "hook": "Usha woke in love with a young man she had seen only in a dream.",
+    "body": "Usha woke in love with a young man she had seen only in a dream. How could she find someone whose name she did not know? Her companion Chitralekha drew possible faces. At last Usha recognized Aniruddha. Her friend’s skill turned a private dream into a meeting, with consequences for both their families.",
+    "reference": "Book 5 · Chapters 32–33",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=606",
+    "painting": "vishnu-5-32.webp",
+    "alt": "Usha, a young Indian princess, leans over her friend Chitralekha’s series of painted portraits and recognizes Aniruddha's face in one, quiet sunlit palace room"
+  },
+  {
+    "id": "vishnu-5-35",
+    "book": "Vishnu Purana",
+    "title": "A City Tilts toward the River",
+    "hook": "Samba was held prisoner, and Balarama came to Hastinapura to ask for his release.",
+    "body": "Samba was held prisoner, and Balarama came to Hastinapura to ask for his release. The demand met an insulting refusal. Balarama set his plough against the city and began drawing it toward the river. Faced with the loss of their home, the rulers changed their answer and returned the captive.",
+    "reference": "Book 5 · Chapter 35",
+    "edition": "Original short retelling from H. H. Wilson’s English edition",
+    "href": "/texts/wilson-1840.pdf#page=616"
+  },
+  {
+    "id": "shiva-2-1-2",
+    "book": "Shiva Purana",
+    "title": "Indra Sends Spring to the Hermitage",
+    "hook": "From his place among the gods, Indra heard that Narada was deep in meditation.",
+    "body": "From his place among the gods, Indra heard that Narada was deep in meditation. He feared what such concentration might win for the sage. Kama set out to break it. Spring arrived around the hermitage, but Narada remained absorbed. Indra’s plan had failed. The danger now came from another direction: Narada began to take pride in how little temptation had disturbed him.",
+    "reference": "Rudra Samhita · Srishti Khanda · Chapter 2",
+    "edition": "Original short retelling · English",
+    "href": "/texts/shiva/book-2-1-ch-2.html"
+  },
+  {
+    "id": "shiva-2-1-3",
+    "book": "Shiva Purana",
+    "title": "The Face Narada Could Not See",
+    "hook": "At a princess’s choice of husband, Narada believed that Vishnu had given him a face certain to win her favour.",
+    "body": "At a princess’s choice of husband, Narada believed that Vishnu had given him a face certain to win her favour. Other guests could see the face he himself could not. The princess passed him by. Only after the assembly did Narada look at his reflection and understand why those who had recognized him were laughing.",
+    "reference": "Rudra Samhita · Srishti Khanda · Chapter 3",
+    "edition": "Original short retelling · English",
+    "href": "/texts/shiva/book-2-1-ch-3.html"
+  },
+  {
+    "id": "shiva-2-1-17",
+    "book": "Shiva Purana",
+    "title": "A Lamp for One More Night",
+    "hook": "Gunanidhi entered a Shiva shrine at night hoping to steal food.",
+    "body": "Gunanidhi entered a Shiva shrine at night hoping to steal food. The devotees had fallen asleep, and the lamp was burning too dimly for him to see. He made a wick from his clothing and brightened it. When his theft was discovered he lost his life, but the light he had tended became part of his story too: Shiva’s attendants claimed him as their own.",
+    "reference": "Rudra Samhita · Srishti Khanda · Chapters 17–18",
+    "edition": "Original short retelling · English",
+    "href": "/texts/shiva/book-2-1-ch-17.html"
+  },
+  {
+    "id": "shiva-2-3-5",
+    "book": "Shiva Purana",
+    "title": "Mena’s Longed-for Daughter",
+    "hook": "Mena had worshipped the Goddess in the hope of welcoming her into the mountain household.",
+    "body": "Mena had worshipped the Goddess in the hope of welcoming her into the mountain household. When the Goddess appeared, Mena asked for children and for the Goddess herself to be born as her daughter. The promise was fulfilled with Parvati’s birth. The being whom Mena had addressed in worship was now a child she could hold.",
+    "reference": "Rudra Samhita · Parvati Khanda · Chapters 5–6",
+    "edition": "Original short retelling · English",
+    "href": "/texts/shiva/book-2-3-ch-5.html"
+  },
+  {
+    "id": "shiva-2-3-15",
+    "book": "Shiva Purana",
+    "title": "Taraka’s Carefully Chosen Boon",
+    "hook": "Taraka’s long austerities brought Brahma before him.",
+    "body": "Taraka’s long austerities brought Brahma before him. The strength he asked for came with what appeared to be an impossible exception: a son of Shiva could defeat him. Shiva was living as an ascetic, and Taraka trusted that no such child would come. The gods soon found themselves subject to a ruler protected by that calculation.",
+    "reference": "Rudra Samhita · Parvati Khanda · Chapters 15–16",
+    "edition": "Original short retelling · English",
+    "href": "/texts/shiva/book-2-3-ch-15.html"
+  },
+  {
+    "id": "shiva-2-3-19",
+    "book": "Shiva Purana",
+    "title": "When Kama Drew His Bow",
+    "hook": "Kama’s mission was to turn Shiva’s attention toward Parvati.",
+    "body": "Kama’s mission was to turn Shiva’s attention toward Parvati. Spring surrounded the place of meditation, and the archer prepared his flower-tipped weapon. Shiva perceived who was disturbing him; fire from his forehead consumed Kama. Rati, who had accompanied her husband, was left to reckon with the cost of a task the gods had given him.",
+    "reference": "Rudra Samhita · Parvati Khanda · Chapter 19",
+    "edition": "Original short retelling · English",
+    "href": "/texts/shiva/book-2-3-ch-19.html"
+  },
+  {
+    "id": "shiva-2-3-22",
+    "book": "Shiva Purana",
+    "title": "The Leaves Parvati Gave Up",
+    "hook": "Parvati went to the forest determined to win Shiva through austerity.",
+    "body": "Parvati went to the forest determined to win Shiva through austerity. Seasons passed while she held to her practice. Her food grew simpler until even leaves were set aside, an act remembered in the name Aparna. The choice that her family had hoped she would abandon had become the centre of her life.",
+    "reference": "Rudra Samhita · Parvati Khanda · Chapters 22–23",
+    "edition": "Original short retelling · English",
+    "href": "/texts/shiva/book-2-3-ch-22.html"
+  },
+  {
+    "id": "shiva-2-3-26",
+    "book": "Shiva Purana",
+    "title": "A Visitor Questions Parvati’s Choice",
+    "hook": "An ascetic visitor asked Parvati whom she hoped to marry.",
+    "body": "An ascetic visitor asked Parvati whom she hoped to marry. On hearing Shiva’s name, he dwelt on everything a family might dread in such a bridegroom: the ashes, the strange companions, the absence of worldly splendour. Parvati defended her choice. When she would hear no more, the visitor revealed that the one she defended stood before her.",
+    "reference": "Rudra Samhita · Parvati Khanda · Chapters 26–28",
+    "edition": "Original short retelling · English",
+    "href": "/texts/shiva/book-2-3-ch-26.html"
+  },
+  {
+    "id": "shiva-2-3-40",
+    "book": "Shiva Purana",
+    "title": "The Bridegroom in the Mountain City",
+    "hook": "Mena watched the procession approach, trying to pick out her daughter’s future husband among the splendid arrivals.",
+    "body": "Mena watched the procession approach, trying to pick out her daughter’s future husband among the splendid arrivals. When Shiva appeared with his extraordinary attendants, the sight overwhelmed her. The celebration could not go forward while the bride’s mother remained terrified. It was a different, gracious appearance of the same bridegroom that finally brought delight to the city.",
+    "reference": "Rudra Samhita · Parvati Khanda · Chapters 40–45",
+    "edition": "Original short retelling · English",
+    "href": "/texts/shiva/book-2-3-ch-40.html"
+  },
+  {
+    "id": "shiva-2-3-51",
+    "book": "Shiva Purana",
+    "title": "Rati’s Request at the Wedding",
+    "hook": "Amid the joy of Shiva and Parvati’s marriage, Rati remembered the husband she had lost.",
+    "body": "Amid the joy of Shiva and Parvati’s marriage, Rati remembered the husband she had lost. She approached Shiva carrying the remains of Kama and asked that he be restored. Shiva granted her request. For Rati, a wedding celebrating one union became the occasion on which her own companion returned to her.",
+    "reference": "Rudra Samhita · Parvati Khanda · Chapter 51",
+    "edition": "Original short retelling · English",
+    "href": "/texts/shiva/book-2-3-ch-51.html"
+  }
+]

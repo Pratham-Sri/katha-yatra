@@ -1,8 +1,10 @@
 "use client";
 
+import { StudyJourney } from "./Study";
+import { GitaCover, gitaEntries } from "./Gita";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { epics, guides, lessons, volumes, wilson } from "./data";
+import { storyCatalogue, storyOrigins, epics, guides, lessons, volumes, wilson } from "./data";
 
 export type Entry = {title:string; href:string; detail:string; aliases?:string};
 export type EpicPage = {book:typeof epics[number]; n:number; titles:string[]; text:string};
@@ -32,7 +34,7 @@ const books = epics.map(book => {
   return { title:book.title, name, aliases:name, detail:[name,"English",book.sections+" sections"].filter(Boolean).join(" · "),
     href:"/epics/"+book.id+"/1", series, number, sections:book.sections };
 });
-const stories = lessons.map(l => ({title:l.title, detail:l.book+" · Illustrated story", href:"/story/"+l.id,aliases:l.characters.join(" ")}));
+const stories = storyCatalogue.map(s => ({title:s.title, detail:s.book+" · "+s.format, href:"/story/"+s.id,aliases:lessons.find(l=>l.id===s.id)?.characters.join(" ") || ""}));
 const references = guides.map(g => ({title:g.title,detail:g.type+" · Reference guide",href:"/guide/"+g.id}));
 const normalize = (s:string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();
 export function remember(entry:Entry) {
@@ -45,7 +47,7 @@ export function Resume() {
   const [last,setLast]=useState<Entry|null>(null);
   useEffect(()=>{
     function load(){
-      try {const v=JSON.parse(localStorage.getItem(resumeKey)||"null"); setLast(v && typeof v.title==="string" && typeof v.detail==="string" && /^\/(texts|epics|story|guide)\/[\w./#=%+&-]+$/.test(v.href) ? v : null);} catch {}
+      try {const v=JSON.parse(localStorage.getItem(resumeKey)||"null"); setLast(v && typeof v.title==="string" && typeof v.detail==="string" && /^\/(texts|epics|story|guide|gita)\/[\w./#=%+&-]+$/.test(v.href) ? v : null);} catch {}
     }
     load(); window.addEventListener("pageshow",load); return ()=>window.removeEventListener("pageshow",load);
   },[]);
@@ -55,7 +57,7 @@ export function Finder({chapters}:{chapters:Entry[]}) {
   const [query,setQuery]=useState("");
   const [limit,setLimit]=useState(10);
   const words = normalize(query).split(/\s+/).filter(Boolean);
-  const results=words.length ? [...shelf,...volumesList,...books,...stories,...references,...chapters,...englishChapters].filter((e:Entry)=>{
+  const results=words.length ? [{title:"Bhagavad Gita",detail:"18 chapters · English verse translation",href:"/gita",aliases:"Geeta भगवद्गीता गीता"},...shelf,...gitaEntries,...volumesList,...books,...stories,...references,...chapters,...englishChapters].filter((e:Entry)=>{
     const label=normalize([e.title,e.detail,e.aliases].join(" "));
     return words.every(w=>/^\d+$/.test(w) ? label.split(/\D+/).includes(w) : label.includes(w));
   }) : [];
@@ -87,19 +89,27 @@ function PuranaShelf() {
 }
 
 export function Landing({chapters}:{chapters:Entry[]}) {
-  return <div className="landing">
-    <section className="welcome"><div><h1>The scripture library</h1><p>Choose a Purana, read an epic, or begin with an illustrated story.</p>
-      <div className="shelf-shortcuts"><a href="#scriptures">Puranas &amp; Devi Gita</a><a href="#epic-books">Epics</a><a href="#stories">Stories</a><a href="#guides">Guides</a></div>
+  const groups=[["scriptures","Puranas & Devi Gita"],["epic-books","Epic books"],["stories","Stories"],["guides","Reading guides"]];
+  const [active,setActive]=useState("scriptures");
+  useEffect(()=>{
+    const follow=()=>{const hash=window.location.hash.slice(1);setActive(["epic-books","stories","guides"].includes(hash)?hash:"scriptures");};
+    follow();window.addEventListener("hashchange",follow);return ()=>window.removeEventListener("hashchange",follow);
+  },[]);
+  return <div className="landing"><Resume/><StudyJourney compact/>
+    <section className="welcome"><div><h1>Where would you like to begin?</h1><p>Meet a character through a short story, or settle into a scripture chapter by chapter.</p>
+      <div className="shelf-shortcuts"><Link href="/story/ganesha">Start with Ganesha’s story →</Link><Link href="/study">Compare two readings →</Link><a href="#find-reading">Find a specific text ↓</a></div>
     </div><img src="/texts/shiva/kailash.jpg" alt="Shiva beneath a cedar on the slopes of Mount Kailash" /></section>
-    <Finder chapters={chapters}/><Resume/>
-    <section id="scriptures"><div className="section-title"><h2>Puranas &amp; Devi Gita</h2></div>
+    <Finder chapters={chapters}/><GitaCover/>
+    <h2 className="section">Browse the collection</h2><nav className="collection-nav" aria-label="Choose a collection">{groups.map(([key,label])=><a key={key} href={"#"+key} aria-current={active===key?"true":undefined} onClick={()=>setActive(key)}>{label}</a>)}</nav>
+    <section id="scriptures" hidden={active!=="scriptures"}><div className="section-title"><h2>Puranas &amp; Devi Gita</h2></div>
       <p className="catalogue-note">Choose from {volumes.length} Sanskrit volumes. Some editions cover a single khanda. The AI cover paintings illustrate themes from the collection.</p><PuranaShelf/></section>
-    <section id="epic-books"><div className="section-title"><h2>Epic books</h2></div><EpicShelf/></section>
-    <section id="stories"><div className="section-title"><h2>Illustrated stories</h2></div><div className="book-shelf">{lessons.map((lesson,i)=>
-      <a className="book-tile" href={stories[i].href} onClick={()=>remember(stories[i])} key={lesson.id}>
-        <img src={"/art/"+lesson.art.file} loading="lazy" alt=""/><div><h3>{lesson.title}</h3><small>{lesson.book}</small></div>
-      </a>)}</div></section>
-    <section id="guides"><div className="section-title"><h2>Reading guides</h2></div><div className="entry-list">{references.map(readingLink)}</div>
+    <section id="epic-books" hidden={active!=="epic-books"}><div className="section-title"><h2>Epic books</h2></div><EpicShelf/></section>
+    <section id="stories" hidden={active!=="stories"}><div className="section-title"><h2>Stories by origin</h2><Link href="/learn">All {storyCatalogue.length} stories →</Link></div>
+      {storyOrigins.map(book=><div key={book}><h3 className="section">{book}</h3><div className="book-shelf">
+        {storyCatalogue.filter(s=>s.book===book).map(s=><a className="book-tile" href={"/story/"+s.id} key={s.id}>
+          <img src={"/art/"+s.art} loading="lazy" alt=""/><div><h3>{s.title}</h3><small>{s.format}</small></div></a>)}
+      </div></div>)}</section>
+    <section id="guides" hidden={active!=="guides"}><div className="section-title"><h2>Reading guides</h2></div><div className="entry-list">{references.map(readingLink)}</div>
       <div className="actions section"><Link className="btn" href="/explore">Character index</Link><Link className="btn" href="/gallery">Painting gallery</Link></div>
     </section></div>;
 }
@@ -109,7 +119,7 @@ export function ScriptureShelf({chapters}:{chapters:Entry[]}) {
     <p>Open a Purana in Sanskrit, choose an English translation, or read an epic by book.</p>
     <Finder chapters={chapters}/>
     <Resume/>
-    <section aria-labelledby="purana-heading"><div className="section-title">
+    <GitaCover/><section aria-labelledby="purana-heading"><div className="section-title">
       <h2 id="purana-heading">Puranas &amp; Devi Gita</h2><a href="#epic-books">Jump to epics ↓</a>
     </div><PuranaShelf/></section>
     <section id="epic-books"><div className="section-title"><h2>Epic books</h2></div><EpicShelf/></section>

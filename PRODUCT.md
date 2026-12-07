@@ -47,3 +47,33 @@ The homepage offers a title search and four direct scripture entrances. **Script
 Two findings informed the layout. Readers benefit from help at the moment they need it, so search shows examples in the field and first-time readers can open a short story immediately. Visible names, languages, and the last chapter reduce the work of remembering where to go. [Nielsen Norman Group on onboarding](https://www.nngroup.com/articles/onboarding-tutorials/) · [Recognition and recall](https://www.nngroup.com/articles/recognition-and-recall/)
 
 To evaluate the design with readers, ask a newcomer to find the Shiva chapter on the column of fire and open an English epic section. Record time, wrong turns, and whether they needed help. On a second visit ask them to resume the exact chapter. Compare these tasks with the previous homepage before drawing conclusions about retention. Reading position is stored locally on the device.
+
+## Entry paths and reading guidance
+
+The intended discovery routes are a search result for a title or chapter, a link another reader shares, and a direct return on the same device. These are design scenarios; we have no live acquisition data. Descriptive page titles, previews and ordinary links give a visitor useful context before opening a page. A shared Gita chapter has its own URL, edition credit, position, contents and adjacent reading, so a newcomer can start there. Home offers an immediate short story, a specific-text search and one catalogue family at a time. The last reading sits above these choices for returning visitors. [Google Search Central](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) · [Nielsen Norman Group on orientation](https://www.nngroup.com/articles/navigation-you-are-here/)
+
+Evaluate with three tasks: start an illustrated story from Home; arrive at Gita chapter 3 from a shared link and identify its source and next chapter; leave, return and recover the same chapter. Record completion, wrong turns and whether readers can predict the next action. Search traffic and long-term retention require a deployed site and actual reader observations.
+
+## Engagement research and the source-comparison pilot
+
+### What other products give a reader
+
+| Reader task | Observed product behavior | Decision for KathaYatra |
+| --- | --- | --- |
+| Return to an unfinished narrative | Katha Sagar’s public journal organizes ongoing, half-read and saved material; its pillar story names the tradition, chapter range and reading time. These reduce the effort of re-entry and establish perspective. [Journal](https://kathasagar.app/you/) · [Story](https://kathasagar.app/stories/shivas-pillar-of-fire/story/) | Keep resume as the default. Give a returning learner an additional, specific question they personally chose to revisit. |
+| Study an edition closely | IIT Kanpur offers chapter-level access, continuous Gita reading and commentary divisions. A specialist can enter by a known textual location. [Gita reader](https://heritage.iitk.ac.in/SBG) | Give beginners a question with two bounded passages, with direct routes back to each edition. Label an editorial note separately from a translation excerpt. |
+| Relate material to an everyday concern | Bhagavad Gita For All presents shloka-level video explanations and practical life lessons. Its companion storefront offers situational quizzes. [Product](https://www.bhagavadgitaforall.com/) · [Companion](https://shop.bhagavadgitaforall.com/) | Invest first in experiences supported by our existing multi-scripture collection. A learner can compare Dhruva’s teachers in two tellings without a new media production pipeline. |
+
+These observations concern public product pages. They establish available reader workflows. They do not establish competitors’ retention rates or prove feature exclusivity.
+
+### Why invite recall after reading?
+
+Roediger and Karpicke compared repeated study with recall practice for prose passages. Study performed better on an immediate test in one experiment, while recall practice improved delayed performance. Karpicke and Roediger separately demonstrated a delayed benefit with vocabulary learning. The prose experiment is more relevant here. Neither experiment tested devotional reading, our inter-review intervals, or whether people choose to revisit a website. [Prose experiment](https://journals.sagepub.com/doi/10.1111/j.1467-9280.2006.01693.x) · [Vocabulary experiment](https://pubmed.ncbi.nlm.nih.gov/18276894/)
+
+The existing product could resume a location and score an immediate quiz. It gave little help answering a comparison question from memory later. The pilot adds three comparisons with source evidence, optional recall before revealing the answer, and a device-local review list. Practice tomorrow schedules one calendar day. Successful due reviews use 3, 7, then 14 days as provisional intervals. Early practice preserves the due date. Readers can remove a question at any time. The learner self-assesses; the app does not infer religious understanding from a click.
+
+### How to tell whether it earns a return visit
+
+Recruit both first-time and returning readers for a one-week opt-in pilot. Give two groups the same readings and source links. One group reads the ordinary pages; the other also sees the comparison and review invitation. On day seven ask a fresh attribution question without showing either group the answer. Score correct detail and correct source separately using a rubric set beforehand. Record group sizes and uncertainty. Three cards are enough for a feasibility test, not a catalogue-wide efficacy claim.
+
+Measure completed delayed attribution questions per enrolled reader and voluntary returns per reader within seven days. For diagnosis, count opening the evidence, choosing a review date, and completing a due review. Interview readers who leave before revealing the answer and those who prefer uninterrupted devotional reading. Check ordinary reading completion and perceived pressure as guardrails. No behavioral events are transmitted by this prototype. Use consented pilot observation before adding telemetry. Expand the comparison bank only if readers can explain the sources and find a later review worthwhile.

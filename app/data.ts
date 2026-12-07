@@ -1,3 +1,4 @@
+import anthology from "../content/story-anthology.json";
 import baseLessons from "../content/lessons.json";
 import storyPack from "../content/story-pack.json";
 import regionalBase from "../content/regional-stories.json";
@@ -47,3 +48,15 @@ export function lessonById(id?: string) {
 export function guideById(id?: string) {
   return (guides as any[]).find((guide) => guide.id === id);
 }
+
+export type AnthologyStory = {
+  id:string; title:string; book:string; hook:string; edition:string; reference:string; href:string;
+  range?:number[]; body?:string; painting?:string; alt?:string;
+};
+export const anthologyStories:AnthologyStory[] = anthology;
+export const storyCatalogue = [
+  ...lessons.map(l=>({id:l.id,title:l.title,book:l.book,hook:l.hook,art:l.art?.file,format:"Illustrated story"})),
+  ...anthologyStories.map(s=>({id:s.id,title:s.title,book:s.book,hook:s.hook,
+    art:s.painting || (s.book==="Ramayana"?"ring.jpg":s.book==="Shiva Purana"?"pillar.jpg":"churning.jpg"),format:s.range?"English verse episode":"Short retelling"})),
+];
+export const storyOrigins=[...new Set(storyCatalogue.map(story=>story.book))];

@@ -3,8 +3,10 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { guideById, guides, imagePath, illustrations, lessonById, lessons, samples } from "./data";
+import { storyOrigins, storyCatalogue, type AnthologyStory, guideById, guides, imagePath, illustrations, lessonById, lessons, samples } from "./data";
 
+import { Study, StudyLink, StudyJourney } from "./Study";
+import { Gita } from "./Gita";
 import { EpicReader, EpicShelf, Landing, Resume, ScriptureShelf, remember, type Entry, type EpicPage } from "./Discovery";
 
 type Journal = { saved: string[]; completed: string[]; read: string[] };
@@ -22,7 +24,7 @@ function Card({ lesson, journal }: { lesson: any; journal: Journal }) {
   </Link>;
 }
 
-export default function Reader({ chapters = [], epic }: { chapters?: Entry[]; epic?: EpicPage }) {
+export default function Reader({ chapters = [], epic, gita, episode }: { chapters?: Entry[]; epic?: EpicPage; gita?: {n:number;text:string}; episode?: {story:AnthologyStory;cantos:[string,string][]} }) {
   const pathname = usePathname();
   const [ready, setReady] = useState(false);
   const [journal, setJournal] = useState<Journal>(emptyJournal);
@@ -45,14 +47,29 @@ export default function Reader({ chapters = [], epic }: { chapters?: Entry[]; ep
   const lesson = lessonById(id);
 
   useEffect(() => {
+    if (episode) remember({title:episode.story.title,href:pathname,detail:episode.story.book+" · Story"});
     if (screen === "story" && lesson) remember({title:lesson.title,href:pathname,detail:lesson.book+" · Illustrated story"});
     if (epic) remember({title:epic.titles[epic.n-1],href:pathname,detail:epic.book.title});
     const guide = screen === "guide" && guideById(id);
     if (guide) remember({title:guide.title,href:pathname,detail:guide.type});
-  }, [pathname, screen, lesson, epic, id]);
+  }, [pathname, screen, lesson, epic, id, episode]);
 
   const content = useMemo(() => {
     if (screen === "home") return <Landing chapters={chapters}/>;
+    if (screen==="study") return <Study key={id || "index"} id={id}/>;
+    if (episode) {
+      const {story,cantos}=episode;
+      const readKey="story/"+story.id;
+      return <><Link className="back" href={"/learn#"+originId(story.book)}>← {story.book} stories</Link>
+        <p className="eyebrow">{story.book} · Katha</p><h1>{story.title}</h1>
+        <p className="meta">{story.edition} · {story.reference}</p>
+        <div className="actions"><button onClick={()=>save(story.id)}>{journal.saved.includes(story.id)?"Remove bookmark":"Bookmark"}</button></div>
+        {story.painting&&<figure className="scene-art reading"><img src={imagePath(story.painting)} alt={story.alt}/><figcaption>AI illustration</figcaption></figure>}
+        {cantos.length>0 ? <><p className="reading">{story.hook}</p>{cantos.map(([title,text])=><article className="reading" key={title}><h2>{title}</h2><div className="epic-text">{text}</div></article>)}</>:<article className="reading"><p>{story.body}</p></article>}
+        <div className="actions"><a className="btn" href={story.href}>Read the source · {story.reference}</a><button disabled={journal.read.includes(readKey)} onClick={()=>markRead(readKey)}>{journal.read.includes(readKey)?"Marked as read":"Mark as read"}</button></div>
+        <Link className="back" href={"/learn#"+originId(story.book)}>More from the {story.book} →</Link></>;
+    }
+    if (gita) return <Gita {...gita}/>;
     if (epic) return <EpicReader page={epic}/>;
     if (screen === "story" && lesson) return <Story lesson={lesson} language={language} setLanguage={setLanguage} saved={journal.saved.includes(lesson.id)} onSave={() => save(lesson.id)} onRead={() => markRead(`story/${lesson.id}`)} />;
     if (screen === "quiz" && lesson) return <Quiz lesson={lesson} onComplete={() => setJournal((current) => ({ ...current, completed: current.completed.includes(lesson.id) ? current.completed : [...current.completed, lesson.id], read: current.read.includes(`story/${lesson.id}`) ? current.read : [...current.read, `story/${lesson.id}`] }))} />;
@@ -66,24 +83,35 @@ export default function Reader({ chapters = [], epic }: { chapters?: Entry[]; ep
     if (screen === "epics") return <><h1>Epics</h1><EpicShelf /></>;
     if (screen === "learn") return <Learn journal={journal} />;
     return <NotFound />;
-  }, [screen, id, lesson, language, journal, chapters, epic]);
+  }, [screen, id, lesson, language, journal, chapters, epic, gita, episode]);
 
   return <>
     <a className="skip" href="#main-content">Skip to content</a><header><div className="bar"><Link className="brand" href="/"><span className="mark" aria-hidden="true">✺</span> KathaYatra</Link>
-      <nav aria-label="Main navigation">{[["/","Home","home"],["/granth","Scriptures","granth epics"],["/learn","Stories","learn story verse quiz"],["/library","Explore","library explore gallery guide"],["/journey","My journey","journey"]].map(([href,label,screens])=><Link key={href} href={href} aria-current={screens.split(" ").includes(screen) ? "page" : undefined}>{label}</Link>)}</nav>
+      <nav aria-label="Main navigation">{[["/","Home","home"],["/granth","Scriptures","granth epics gita"],["/learn","Stories","learn story verse quiz"],["/library","Explore","library explore gallery guide study"],["/journey","My journey","journey"]].map(([href,label,screens])=><Link key={href} href={href} aria-current={screens.split(" ").includes(screen) ? "page" : undefined}>{label}</Link>)}</nav>
     </div></header>
     <main id="main-content" tabIndex={-1}>{content}</main><footer>KathaYatra · Private research edition</footer>
   </>;
 }
 
+const originId=(name:string)=>name.toLowerCase().replaceAll(" ","-");
+function StorySections({journal}:{journal:Journal}){
+  return <><h2>Stories by origin</h2><p>{storyCatalogue.length} stories · Choose a scripture</p>
+    <div className="actions">{storyOrigins.map(book=><a className="btn" key={book} href={"#"+originId(book)}>{book} ({storyCatalogue.filter(s=>s.book===book).length})</a>)}</div>
+    {storyOrigins.map(book=><section key={book} id={originId(book)} className="section"><h2>{book}</h2><div className="grid">
+      {storyCatalogue.filter(s=>s.book===book).map(s=><Link key={s.id} className="card imagecard" href={"/story/"+s.id}>
+        <img loading="lazy" src={imagePath(s.art)} alt=""/><p className="eyebrow">{s.format}</p><h3>{s.title}</h3><p>{s.hook}</p>
+        <span className="pill">{journal.read.includes("story/"+s.id)?"Revisit story":"Read story"} →</span></Link>)}
+    </div></section>)}</>;
+}
+
 function Learn({ journal }: { journal: Journal }) {
-  const next = lessons.find((item) => !journal.read.includes(`story/${item.id}`)) || lessons[0];
-  return <><section className="hero"><img className="cover-art" src={imagePath(next.art?.file)} alt="" /><p className="eyebrow">{next.book} · Katha</p><h1>{next.title}</h1><p>{next.hook}</p><div className="actions"><ButtonLink href={`/story/${next.id}`} primary>Enter the story →</ButtonLink></div></section><div className="actions"><ButtonLink href="/granth">Read the Granth</ButtonLink><ButtonLink href="/gallery">Explore paintings</ButtonLink><ButtonLink href="/epics">Read the epics</ButtonLink></div><h2>Illustrated stories</h2><div className="grid">{lessons.map((item) => <Card key={item.id} lesson={item} journal={journal} />)}</div></>;
+  const next = storyCatalogue.find(item => !journal.read.includes(`story/${item.id}`)) || storyCatalogue[0];
+  return <><section className="hero"><img className="cover-art" src={imagePath(next.art)} alt="" /><p className="eyebrow">{next.book} · Katha</p><h1>{next.title}</h1><p>{next.hook}</p><div className="actions"><ButtonLink href={`/story/${next.id}`} primary>Enter the story →</ButtonLink></div></section><div className="actions"><ButtonLink href="/granth">Read the Granth</ButtonLink><ButtonLink href="/gallery">Explore paintings</ButtonLink><ButtonLink href="/epics">Read the epics</ButtonLink></div><Link className="back" href="/study">Compare two readings →</Link><StorySections journal={journal}/></>;
 }
 
 function Story({ lesson, language, setLanguage, saved, onSave, onRead }: any) {
   const scenes = language === "hi" ? lesson.scenesHi : language === "en" ? lesson.scenes : lesson.regional?.[language] || lesson.scenes;
-  return <><Link className="back" href="/learn">← Stories</Link><p className="eyebrow">{lesson.book} · Katha</p><h1>{lesson.title}</h1><p className="meta">Original retelling · {lesson.chapter}</p><div className="actions"><label>Story language<select value={language} onChange={(event) => setLanguage(event.target.value)}><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option><option value="ne">नेपाली</option></select></label><button onClick={onSave}>{saved ? "Remove bookmark" : "Bookmark"}</button><button onClick={() => speech(scenes.map((scene: any) => scene[1]).join(" "))}>Listen</button></div><article className="reading">{scenes.map((scene: any, index: number) => <section key={scene[0]}><h3>{scene[0]}</h3><p>{scene[1]}</p>{lesson.art?.after === index && <figure className="scene-art"><img src={imagePath(lesson.art.file)} alt={lesson.art.alt || "Illustration"} /><figcaption>Illustration</figcaption></figure>}</section>)}<h3>Reflection</h3><p>{lesson.reflection}</p></article><div className="actions"><ButtonLink href={`/verse/${lesson.id}`}>Read the source</ButtonLink><ButtonLink href={`/quiz/${lesson.id}`} primary onClick={onRead}>Take the quiz →</ButtonLink></div></>;
+  return <><Link className="back" href="/learn">← Stories</Link><p className="eyebrow">{lesson.book} · Katha</p><h1>{lesson.title}</h1><p className="meta">Original retelling · {lesson.chapter}</p><div className="actions"><label>Story language<select value={language} onChange={(event) => setLanguage(event.target.value)}><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option><option value="ne">नेपाली</option></select></label><button onClick={onSave}>{saved ? "Remove bookmark" : "Bookmark"}</button><button onClick={() => speech(scenes.map((scene: any) => scene[1]).join(" "))}>Listen</button></div><article className="reading">{scenes.map((scene: any, index: number) => <section key={scene[0]}><h3>{scene[0]}</h3><p>{scene[1]}</p>{lesson.art?.after === index && <figure className="scene-art"><img src={imagePath(lesson.art.file)} alt={lesson.art.alt || "Illustration"} /><figcaption>Illustration</figcaption></figure>}</section>)}<h3>Reflection</h3><p>{lesson.reflection}</p></article><div className="actions"><ButtonLink href={`/verse/${lesson.id}`}>Read the source</ButtonLink><ButtonLink href={`/quiz/${lesson.id}`} primary onClick={onRead}>Take the quiz →</ButtonLink></div><StudyLink page={"story/"+lesson.id}/></>;
 }
 
 function Quiz({ lesson, onComplete }: any) {
@@ -93,10 +121,10 @@ function Quiz({ lesson, onComplete }: any) {
 }
 
 function Gallery() { return <><p className="eyebrow">Visual library</p><h1>Paintings and scenes</h1><div className="grid">{illustrations.map((art: any) => <article className="card" key={`${art.owner}-${art.file}`}><img src={imagePath(art.file)} alt={art.alt} /><p className="meta">{lessonById(art.owner)?.title || guideById(art.owner)?.title}</p></article>)}</div></>; }
-function Library() { return <><p className="eyebrow">Reference library</p><h1>Explore the library</h1><div className="actions"><ButtonLink href="/explore">Characters</ButtonLink><ButtonLink href="/gallery">Paintings</ButtonLink><ButtonLink href="/granth">Scriptures</ButtonLink></div><h2 className="section">Reading guides</h2><div className="grid">{(guides as any[]).map((guide) => <Link className="card" href={`/guide/${guide.id}`} key={guide.id}><p className="eyebrow">{guide.type}</p><h3>{guide.title}</h3><p>{guide.body}</p></Link>)}</div></>; }
-function Journey({ journal }: { journal: Journal }) { return <><p className="eyebrow">My journey</p><h1>Your reading journal</h1><Resume/>{!journal.saved.length && !journal.completed.length && <p>Bookmark a story as you read to keep it here. <Link className="back" href="/learn">Browse stories →</Link></p>}<h2>Completed · {journal.completed.length} / {lessons.length}</h2><div className="grid">{lessons.filter((lesson) => journal.completed.includes(lesson.id)).map((lesson) => <Card key={lesson.id} lesson={lesson} journal={journal} />)}</div><h2 className="section">Bookmarks</h2><div className="grid">{lessons.filter((lesson) => journal.saved.includes(lesson.id)).map((lesson) => <Card key={lesson.id} lesson={lesson} journal={journal} />)}</div></>; }
+function Library() { return <><p className="eyebrow">Reference library</p><h1>Explore the library</h1><div className="actions"><ButtonLink href="/study">Compare the sources</ButtonLink><ButtonLink href="/explore">Characters</ButtonLink><ButtonLink href="/gallery">Paintings</ButtonLink><ButtonLink href="/granth">Scriptures</ButtonLink></div><h2 className="section">Reading guides</h2><div className="grid">{(guides as any[]).map((guide) => <Link className="card" href={`/guide/${guide.id}`} key={guide.id}><p className="eyebrow">{guide.type}</p><h3>{guide.title}</h3><p>{guide.body}</p></Link>)}</div></>; }
+function Journey({ journal }: { journal: Journal }) { return <><p className="eyebrow">My journey</p><h1>Your reading journal</h1><Resume/><StudyJourney/>{!journal.saved.length && !journal.completed.length && <p>Bookmark a story as you read to keep it here. <Link className="back" href="/learn">Browse stories →</Link></p>}<h2>Completed quizzes · {journal.completed.length} / {lessons.length}</h2><div className="grid">{lessons.filter((lesson) => journal.completed.includes(lesson.id)).map((lesson) => <Card key={lesson.id} lesson={lesson} journal={journal} />)}</div><h2 className="section">Bookmarks</h2><div className="grid">{storyCatalogue.filter(s => journal.saved.includes(s.id)).map(s => <Link className="card imagecard" href={"/story/"+s.id} key={s.id}><img src={imagePath(s.art)} loading="lazy" alt=""/><p className="eyebrow">{s.book}</p><h3>{s.title}</h3></Link>)}</div></>; }
 function Explore({ name }: { name?: string }) { const names = [...new Set(lessons.flatMap((lesson) => lesson.characters))].sort(); if (!name) return <><p className="eyebrow">Character index</p><h1>Explore the stories</h1><div className="actions">{names.map((item) => <ButtonLink href={`/explore/${encodeURIComponent(item)}`} key={item}>{item}</ButtonLink>)}</div></>; const related = lessons.filter((lesson) => lesson.characters.includes(decodeURIComponent(name))); return <><Link className="back" href="/explore">← All characters</Link><h1>{decodeURIComponent(name)}</h1><div className="grid">{related.map((lesson) => <Card lesson={lesson} journal={emptyJournal} key={lesson.id} />)}</div></>; }
-function Guide({ id }: { id?: string }) { const guide = guideById(id) as any; return guide ? <><Link className="back" href="/library">← Reference library</Link><p className="eyebrow">{guide.type}</p><h1>{guide.title}</h1><article className="reading"><p>{guide.body}</p><a className="back" href={guide.url}>Open source ↗</a></article></> : <NotFound />; }
+function Guide({ id }: { id?: string }) { const guide = guideById(id) as any; return guide ? <><Link className="back" href="/library">← Reference library</Link><p className="eyebrow">{guide.type}</p><h1>{guide.title}</h1><article className="reading"><p>{guide.body}</p><a className="back" href={guide.url}>Open source ↗</a></article><StudyLink page={"guide/"+id}/></> : <NotFound />; }
 function Verse({ lesson }: { lesson?: any }) { const sample = (samples as any[]).find((item) => item.id === lesson?.source); return lesson ? <><Link className="back" href={`/story/${lesson.id}`}>← Story</Link><p className="eyebrow">{lesson.book}</p><h1>{lesson.title}</h1><article className="reading"><p className="quote">{sample?.sanskrit || lesson.meaning}</p><p><i>{sample?.iast}</i></p><h3>Reading note</h3><p>{lesson.meaning}</p><p lang="hi">{lesson.meaningHi}</p></article></> : <NotFound />; }
 function NotFound() { return <><h1>Page not found</h1><ButtonLink href="/">Return home</ButtonLink></>; }
 function speech(text: string) { if (typeof window !== "undefined" && window.speechSynthesis) { window.speechSynthesis.cancel(); const utterance = new SpeechSynthesisUtterance(text); utterance.lang = "en-IN"; window.speechSynthesis.speak(utterance); } }
