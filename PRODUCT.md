@@ -39,3 +39,11 @@ Use the Dhruva comparison to test whether readers remember which teacher appears
 2. Have editors check source alignment and all four story languages. Record clearance or substitute editions for which distribution permission is documented.
 3. On macOS, build and sign the iOS package. Test offline navigation, PDF chapter jumps, VoiceOver, installed voices, sharing, notifications and relaunch persistence on iPhone and iPad.
 4. Prepare the icon, support contact and privacy details, then distribute a TestFlight build for feedback.
+
+## Finding and returning to a reading
+
+The homepage offers a title search and four direct scripture entrances. **Scriptures** lists Sanskrit editions and English translations. **Stories** opens illustrated lessons. **Explore** contains guides, characters and paintings. **My journey** collects bookmarks, completed lessons and the last reading on this device.
+
+Two findings informed the layout. Readers benefit from help at the moment they need it, so search shows examples in the field and first-time readers can open a short story immediately. Visible names, languages, and the last chapter reduce the work of remembering where to go. [Nielsen Norman Group on onboarding](https://www.nngroup.com/articles/onboarding-tutorials/) · [Recognition and recall](https://www.nngroup.com/articles/recognition-and-recall/)
+
+To evaluate the design with readers, ask a newcomer to find the Shiva chapter on the column of fire and open an English epic section. Record time, wrong turns, and whether they needed help. On a second visit ask them to resume the exact chapter. Compare these tasks with the previous homepage before drawing conclusions about retention. Reading position is stored locally on the device.

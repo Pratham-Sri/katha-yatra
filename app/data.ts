@@ -23,7 +23,7 @@ const regional = { ...regionalBase, ...regionalPack } as any;
 const lessons: Lesson[] = ([...(baseLessons as any[]), ...(storyPack as any[])] as Lesson[]).map((lesson) => ({
   ...lesson,
   regional: regional[lesson.id] || {},
-  art: { file: `${lesson.id}.jpg`, alt: lesson.title },
+  art: lesson.art,
 })) as Lesson[];
 
 for (const illustration of illustrations as any[]) {

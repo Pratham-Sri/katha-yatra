@@ -4,8 +4,10 @@ KathaYatra is a Next.js story and scripture reader.
 
 ## Run locally
 
+Use Node.js 24 LTS with the locked dependencies.
+
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 

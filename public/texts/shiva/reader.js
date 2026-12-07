@@ -3,7 +3,11 @@ const storage = "kathayatra.shiva.chapter.v1";
 const chapter = document.body.dataset.chapter;
 const resume = document.getElementById("resume");
 try {
-  if (chapter) localStorage.setItem(storage, chapter);
+  if (chapter) {
+    localStorage.setItem(storage, chapter);
+    localStorage.setItem("kathayatra.last-reading.v1", JSON.stringify({title:document.querySelector("h1").textContent,
+      detail:document.querySelector("main .meta").textContent, href:location.pathname}));
+  }
   else {
     const saved = localStorage.getItem(storage);
     const item = [...document.querySelectorAll("li a")].find(a => a.getAttribute("href") === saved);
@@ -40,3 +44,6 @@ if (search) {
     document.getElementById("result").textContent = terms.length ? matches + " matching chapters" : "";
   });
 }
+
+const homeLink=document.querySelector("header a");
+if(homeLink) homeLink.href="/granth";

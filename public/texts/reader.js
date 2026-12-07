@@ -33,7 +33,7 @@ function draw() {
     article.append(node("small","CSV record "+(index+2)+" including header"));el("rows").append(article);
   }
   el("count").textContent=matches.length ? (start+1)+"–"+Math.min(start+pageSize,matches.length)+" of "+matches.length.toLocaleString()+" matching records" : "No matching records.";
-  el("prev").disabled=page===0;el("next").disabled=start+pageSize>=matches.length;
+  keepPlace(); el("prev").disabled=page===0;el("next").disabled=start+pageSize>=matches.length;
 }
 function filter() {
   const q=el("query").value.trim().normalize().toLowerCase(),ch=el("chapter").value;
@@ -43,5 +43,18 @@ function filter() {
 el("query").oninput=()=>{clearTimeout(searchTimer);searchTimer=setTimeout(filter,120);};
 el("chapter").onchange=filter;el("script").onchange=draw;
 for(const [id,step] of [["prev",-1],["next",1]]) el(id).onclick=()=>{page+=step;draw();el("count").scrollIntoView();};
-filter();
 
+
+const libraryLink=document.querySelector('a[href*="#granth"]');
+if(libraryLink) libraryLink.href="/granth";
+function keepPlace() {
+  const hash=new URLSearchParams({chapter:el("chapter").value,page:String(page),q:el("query").value,script:el("script").value});
+  try {localStorage.setItem("kathayatra.last-reading.v1",JSON.stringify({title:meta.title,detail:el("chapter").value || "Sanskrit source edition",href:location.pathname+"#"+hash}));} catch {}
+}
+const place=new URLSearchParams(location.hash.slice(1));
+if([...el("chapter").options].some(o=>o.value===place.get("chapter"))) el("chapter").value=place.get("chapter");
+el("query").value=place.get("q") || "";
+if([...el("script").options].some(o=>o.value===place.get("script"))) el("script").value=place.get("script");
+filter();
+page=Math.min(Math.max(0,Number.parseInt(place.get("page"),10)||0),Math.max(0,Math.ceil(matches.length/pageSize)-1));
+draw();
