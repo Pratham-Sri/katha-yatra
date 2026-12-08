@@ -1,3 +1,4 @@
+import folktales from "../content/folktales.json";
 import anthology from "../content/story-anthology.json";
 import baseLessons from "../content/lessons.json";
 import storyPack from "../content/story-pack.json";
@@ -51,12 +52,22 @@ export function guideById(id?: string) {
 
 export type AnthologyStory = {
   id:string; title:string; book:string; hook:string; edition:string; reference:string; href:string;
-  range?:number[]; body?:string; painting?:string; alt?:string;
+  place?:string; range?:number[]; body?:string; painting?:string; alt?:string;
 };
-export const anthologyStories:AnthologyStory[] = anthology;
+export const anthologyStories:AnthologyStory[] = [...anthology,...folktales];
+export const folkOrigins = [...new Set(folktales.map(s => s.book))];
 export const storyCatalogue = [
-  ...lessons.map(l=>({id:l.id,title:l.title,book:l.book,hook:l.hook,art:l.art?.file,format:"Illustrated story"})),
+  ...lessons.map(l=>({id:l.id,title:l.title,book:l.book,hook:l.hook,place:"",art:l.art?.file,format:"Illustrated story"})),
   ...anthologyStories.map(s=>({id:s.id,title:s.title,book:s.book,hook:s.hook,
-    art:s.painting || (s.book==="Ramayana"?"ring.jpg":s.book==="Shiva Purana"?"pillar.jpg":"churning.jpg"),format:s.range?"English verse episode":"Short retelling"})),
+    place:s.place || "",art:s.painting || (s.book==="Ramayana"?"ring.jpg":s.book==="Shiva Purana"?"pillar.jpg":"churning.jpg"),format:s.place?"Regional folktale":s.range?"English verse episode":"Short retelling"})),
 ];
 export const storyOrigins=[...new Set(storyCatalogue.map(story=>story.book))];
+
+export const originId = (name:string) => name.toLowerCase().replaceAll(" ", "-");
+export const collectionSize = 12;
+export function collectionHref(book:string, page=1) {
+  return "/learn/" + originId(book) + (page > 1 ? "/" + page : "");
+}
+export function storyCollection(book:string) {
+  return storyCatalogue.filter(story => story.book === book);
+}

@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import Reader from "../Reader";
 import titles from "../../content/gita-titles.json";
-import { anthologyStories, storyCatalogue, lessonById, guideById, epics } from "../data";
+import { originId, collectionSize, storyCollection, storyOrigins, anthologyStories, storyCatalogue, lessonById, guideById, epics } from "../data";
 import { notFound } from "next/navigation";
 
 const texts = path.join(process.cwd(), "public", "texts");
@@ -28,6 +28,9 @@ export async function generateMetadata({params}:RouteProps){
     description="Read Edwin Arnold’s English verse translation of the Bhagavad Gita"+(chapter?", chapter "+id+": "+chapter: ", with chapter navigation")+".";
   } else if(kind==="story" && storyCatalogue.some(s=>s.id===id)){
     const story=storyCatalogue.find(s=>s.id===id)!; title=story.title+" · "+story.book; description=story.hook;
+  } else if(kind==="learn" && id){
+    const book=storyOrigins.find(name=>originId(name)===id);
+    if(book) title=book+" stories"+(slug[2]?" · Page "+slug[2]:"")+" · KathaYatra";
   } else if(kind==="guide" && guideById(id)){
     const guide=guideById(id); title=guide.title+" · Reading guide"; description=guide.body.slice(0,160);
   } else if(kind==="epics" && id){
@@ -41,11 +44,20 @@ export async function generateMetadata({params}:RouteProps){
 
 export default async function Page({ params }: { params: Promise<{ slug?: string[] }> }) {
   const { slug = [] } = await params;
+  if(slug[0]==="learn" && slug[1]){
+    const book=storyOrigins.find(name=>originId(name)===slug[1]);
+    const page=Number(slug[2] || 1);
+    if(!book || slug.length>3 || (slug[2] && (!/^[1-9]\d*$/.test(slug[2]) || page>Math.ceil(storyCollection(book).length/collectionSize)))) notFound();
+  }
   if(slug[0]==="story"){
     const story=anthologyStories.find(item=>item.id===slug[1]);
     if(slug.length!==2 || (!story && !lessonById(slug[1]))) notFound();
     if(story){
       let cantos:[string,string][]=[];
+      if(story.place){
+        const body=await readFile(path.join(process.cwd(),"content","folktales",story.id+".txt"),"utf8");
+        return <Reader episode={{story:{...story,body}, cantos}}/>;
+      }
       if(story.range){
         const [book,first,last]=story.range;
         const raw=await readFile(path.join(texts,"ramayana-"+book+".js"),"utf8");

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { storyOrigins, storyCatalogue, type AnthologyStory, guideById, guides, imagePath, illustrations, lessonById, lessons, samples } from "./data";
+import { originId, collectionHref, collectionSize, storyCollection, folkOrigins, storyOrigins, storyCatalogue, type AnthologyStory, guideById, guides, imagePath, illustrations, lessonById, lessons, samples } from "./data";
 
 import { Study, StudyLink, StudyJourney } from "./Study";
 import { Gita } from "./Gita";
@@ -60,14 +60,14 @@ export default function Reader({ chapters = [], epic, gita, episode }: { chapter
     if (episode) {
       const {story,cantos}=episode;
       const readKey="story/"+story.id;
-      return <><Link className="back" href={"/learn#"+originId(story.book)}>← {story.book} stories</Link>
-        <p className="eyebrow">{story.book} · Katha</p><h1>{story.title}</h1>
+      return <><Link className="back" href={storyShelf(story.book, story.id)}>← {story.book} stories</Link>
+        <p className="eyebrow">{story.place || story.book+" · Katha"}</p><h1>{story.title}</h1>
         <p className="meta">{story.edition} · {story.reference}</p>
         <div className="actions"><button onClick={()=>save(story.id)}>{journal.saved.includes(story.id)?"Remove bookmark":"Bookmark"}</button></div>
         {story.painting&&<figure className="scene-art reading"><img src={imagePath(story.painting)} alt={story.alt}/><figcaption>AI illustration</figcaption></figure>}
-        {cantos.length>0 ? <><p className="reading">{story.hook}</p>{cantos.map(([title,text])=><article className="reading" key={title}><h2>{title}</h2><div className="epic-text">{text}</div></article>)}</>:<article className="reading"><p>{story.body}</p></article>}
+        {cantos.length>0 ? <><p className="reading">{story.hook}</p>{cantos.map(([title,text])=><article className="reading" key={title}><h2>{title}</h2><div className="epic-text">{text}</div></article>)}</>:<article className="reading">{story.body?.split(/\n\s*\n/).map((paragraph,i)=><p key={i}>{paragraph}</p>)}</article>}
         <div className="actions"><a className="btn" href={story.href}>Read the source · {story.reference}</a><button disabled={journal.read.includes(readKey)} onClick={()=>markRead(readKey)}>{journal.read.includes(readKey)?"Marked as read":"Mark as read"}</button></div>
-        <Link className="back" href={"/learn#"+originId(story.book)}>More from the {story.book} →</Link></>;
+        <StoryNavigation book={story.book} id={story.id}/></>;
     }
     if (gita) return <Gita {...gita}/>;
     if (epic) return <EpicReader page={epic}/>;
@@ -81,9 +81,13 @@ export default function Reader({ chapters = [], epic, gita, episode }: { chapter
     if (screen === "guide") return <Guide id={id} />;
     if (screen === "verse") return <Verse lesson={lesson} />;
     if (screen === "epics") return <><h1>Epics</h1><EpicShelf /></>;
+    if (screen === "learn" && id) {
+      const book = storyOrigins.find(name => originId(name) === id);
+      return book ? <Collection book={book} page={Number(slug[2] || 1)} journal={journal}/> : <NotFound/>;
+    }
     if (screen === "learn") return <Learn journal={journal} />;
     return <NotFound />;
-  }, [screen, id, lesson, language, journal, chapters, epic, gita, episode]);
+  }, [pathname, screen, id, lesson, language, journal, chapters, epic, gita, episode]);
 
   return <>
     <a className="skip" href="#main-content">Skip to content</a><header><div className="bar"><Link className="brand" href="/"><span className="mark" aria-hidden="true">✺</span> KathaYatra</Link>
@@ -93,25 +97,59 @@ export default function Reader({ chapters = [], epic, gita, episode }: { chapter
   </>;
 }
 
-const originId=(name:string)=>name.toLowerCase().replaceAll(" ","-");
-function StorySections({journal}:{journal:Journal}){
-  return <><h2>Stories by origin</h2><p>{storyCatalogue.length} stories · Choose a scripture</p>
-    <div className="actions">{storyOrigins.map(book=><a className="btn" key={book} href={"#"+originId(book)}>{book} ({storyCatalogue.filter(s=>s.book===book).length})</a>)}</div>
-    {storyOrigins.map(book=><section key={book} id={originId(book)} className="section"><h2>{book}</h2><div className="grid">
-      {storyCatalogue.filter(s=>s.book===book).map(s=><Link key={s.id} className="card imagecard" href={"/story/"+s.id}>
+function storyShelf(book:string, id:string) {
+  return collectionHref(book, 1 + Math.floor(storyCollection(book).findIndex(s => s.id === id) / collectionSize));
+}
+
+function StoryNavigation({book,id}:{book:string;id:string}) {
+  const stories = storyCollection(book);
+  const index = stories.findIndex(s => s.id === id);
+  const previous = stories[index - 1], next = stories[index + 1];
+  return <nav className="actions" aria-label="Continue reading">
+    {previous && <ButtonLink href={"/story/" + previous.id}>← {previous.title}</ButtonLink>}
+    <ButtonLink href={storyShelf(book,id)}>{book} collection</ButtonLink>
+    {next && <ButtonLink href={"/story/" + next.id}>{next.title} →</ButtonLink>}
+    <ButtonLink href="/learn">All collections</ButtonLink>
+  </nav>;
+}
+
+function StorySections(){
+  return <><h2>Stories by origin</h2><p>{storyCatalogue.length} stories · Choose a collection</p>
+    {["Scriptures and epics","Regional folktales"].map((label,index)=><section key={label} id={index ? "regional-folktales" : "scripture-stories"}>
+      <h3>{label}</h3><div className="grid xl:grid-cols-4">{storyOrigins.filter(book=>folkOrigins.includes(book) === Boolean(index)).map(book=>{
+        const stories=storyCollection(book);
+        return <Link id={originId(book)} className="card imagecard" key={book} href={collectionHref(book)}>
+          <img loading="lazy" src={imagePath(stories[0].art)} alt=""/><h3>{book}</h3>
+          <p>{stories.length} stories{stories[0].place && " · "+stories[0].place}</p>
+        </Link>;
+      })}</div></section>)}</>;
+}
+
+function Collection({book,page,journal}:{book:string;page:number;journal:Journal}){
+  const stories=storyCollection(book);
+  const pages=Math.ceil(stories.length/collectionSize);
+  return <><Link className="back" href={"/learn#"+originId(book)}>← All story collections</Link>
+    <h1>{book}</h1><p>{stories[0].place || "Scripture and epic stories"} · {stories.length} stories</p>
+    <div className="grid xl:grid-cols-4">{stories.slice((page-1)*collectionSize,page*collectionSize).map(s=>
+      <Link key={s.id} className="card imagecard" href={"/story/"+s.id}>
         <img loading="lazy" src={imagePath(s.art)} alt=""/><p className="eyebrow">{s.format}</p><h3>{s.title}</h3><p>{s.hook}</p>
-        <span className="pill">{journal.read.includes("story/"+s.id)?"Revisit story":"Read story"} →</span></Link>)}
-    </div></section>)}</>;
+        <span className="pill">{journal.read.includes("story/"+s.id)?"Revisit story":"Read story"} →</span></Link>)}</div>
+    <nav className="actions section" aria-label="Collection pages">
+      {page>1 && <ButtonLink href={collectionHref(book,page-1)}>← Previous page</ButtonLink>}
+      {pages>1 && <span>Page {page} of {pages}</span>}
+      {page<pages && <ButtonLink href={collectionHref(book,page+1)}>Next page →</ButtonLink>}
+      <ButtonLink href={"/learn#"+originId(book)}>All collections</ButtonLink>
+    </nav></>;
 }
 
 function Learn({ journal }: { journal: Journal }) {
   const next = storyCatalogue.find(item => !journal.read.includes(`story/${item.id}`)) || storyCatalogue[0];
-  return <><section className="hero"><img className="cover-art" src={imagePath(next.art)} alt="" /><p className="eyebrow">{next.book} · Katha</p><h1>{next.title}</h1><p>{next.hook}</p><div className="actions"><ButtonLink href={`/story/${next.id}`} primary>Enter the story →</ButtonLink></div></section><div className="actions"><ButtonLink href="/granth">Read the Granth</ButtonLink><ButtonLink href="/gallery">Explore paintings</ButtonLink><ButtonLink href="/epics">Read the epics</ButtonLink></div><Link className="back" href="/study">Compare two readings →</Link><StorySections journal={journal}/></>;
+  return <><section className="hero"><img className="cover-art" src={imagePath(next.art)} alt="" /><p className="eyebrow">{next.book} · Katha</p><h1>{next.title}</h1><p>{next.hook}</p><div className="actions"><ButtonLink href={`/story/${next.id}`} primary>Enter the story →</ButtonLink></div></section><div className="actions"><ButtonLink href="/granth">Read the Granth</ButtonLink><ButtonLink href="/learn#regional-folktales">Browse regional folktales</ButtonLink><ButtonLink href="/gallery">Explore paintings</ButtonLink><ButtonLink href="/epics">Read the epics</ButtonLink></div><Link className="back" href="/study">Compare two readings →</Link><StorySections/></>;
 }
 
 function Story({ lesson, language, setLanguage, saved, onSave, onRead }: any) {
   const scenes = language === "hi" ? lesson.scenesHi : language === "en" ? lesson.scenes : lesson.regional?.[language] || lesson.scenes;
-  return <><Link className="back" href="/learn">← Stories</Link><p className="eyebrow">{lesson.book} · Katha</p><h1>{lesson.title}</h1><p className="meta">Original retelling · {lesson.chapter}</p><div className="actions"><label>Story language<select value={language} onChange={(event) => setLanguage(event.target.value)}><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option><option value="ne">नेपाली</option></select></label><button onClick={onSave}>{saved ? "Remove bookmark" : "Bookmark"}</button><button onClick={() => speech(scenes.map((scene: any) => scene[1]).join(" "))}>Listen</button></div><article className="reading">{scenes.map((scene: any, index: number) => <section key={scene[0]}><h3>{scene[0]}</h3><p>{scene[1]}</p>{lesson.art?.after === index && <figure className="scene-art"><img src={imagePath(lesson.art.file)} alt={lesson.art.alt || "Illustration"} /><figcaption>Illustration</figcaption></figure>}</section>)}<h3>Reflection</h3><p>{lesson.reflection}</p></article><div className="actions"><ButtonLink href={`/verse/${lesson.id}`}>Read the source</ButtonLink><ButtonLink href={`/quiz/${lesson.id}`} primary onClick={onRead}>Take the quiz →</ButtonLink></div><StudyLink page={"story/"+lesson.id}/></>;
+  return <><Link className="back" href={storyShelf(lesson.book,lesson.id)}>← {lesson.book} stories</Link><p className="eyebrow">{lesson.book} · Katha</p><h1>{lesson.title}</h1><p className="meta">Original retelling · {lesson.chapter}</p><div className="actions"><label>Story language<select value={language} onChange={(event) => setLanguage(event.target.value)}><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option><option value="ne">नेपाली</option></select></label><button onClick={onSave}>{saved ? "Remove bookmark" : "Bookmark"}</button><button onClick={() => speech(scenes.map((scene: any) => scene[1]).join(" "))}>Listen</button></div><article className="reading">{scenes.map((scene: any, index: number) => <section key={scene[0]}><h3>{scene[0]}</h3><p>{scene[1]}</p>{lesson.art?.after === index && <figure className="scene-art"><img src={imagePath(lesson.art.file)} alt={lesson.art.alt || "Illustration"} /><figcaption>Illustration</figcaption></figure>}</section>)}<h3>Reflection</h3><p>{lesson.reflection}</p></article><div className="actions"><ButtonLink href={`/verse/${lesson.id}`}>Read the source</ButtonLink><ButtonLink href={`/quiz/${lesson.id}`} primary onClick={onRead}>Take the quiz →</ButtonLink></div><StudyLink page={"story/"+lesson.id}/><StoryNavigation book={lesson.book} id={lesson.id}/></>;
 }
 
 function Quiz({ lesson, onComplete }: any) {

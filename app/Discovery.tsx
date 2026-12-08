@@ -4,7 +4,7 @@ import { StudyJourney } from "./Study";
 import { GitaCover, gitaEntries } from "./Gita";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { storyCatalogue, storyOrigins, epics, guides, lessons, volumes, wilson } from "./data";
+import { collectionHref, storyCollection, storyCatalogue, storyOrigins, epics, guides, lessons, volumes, wilson } from "./data";
 
 export type Entry = {title:string; href:string; detail:string; aliases?:string};
 export type EpicPage = {book:typeof epics[number]; n:number; titles:string[]; text:string};
@@ -34,7 +34,7 @@ const books = epics.map(book => {
   return { title:book.title, name, aliases:name, detail:[name,"English",book.sections+" sections"].filter(Boolean).join(" · "),
     href:"/epics/"+book.id+"/1", series, number, sections:book.sections };
 });
-const stories = storyCatalogue.map(s => ({title:s.title, detail:s.book+" · "+s.format, href:"/story/"+s.id,aliases:lessons.find(l=>l.id===s.id)?.characters.join(" ") || ""}));
+const stories = storyCatalogue.map(s => ({title:s.title, detail:s.book+" · "+s.format, href:"/story/"+s.id,aliases:s.place || lessons.find(l=>l.id===s.id)?.characters.join(" ") || ""}));
 const references = guides.map(g => ({title:g.title,detail:g.type+" · Reference guide",href:"/guide/"+g.id}));
 const normalize = (s:string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();
 export function remember(entry:Entry) {
@@ -105,10 +105,11 @@ export function Landing({chapters}:{chapters:Entry[]}) {
       <p className="catalogue-note">Choose from {volumes.length} Sanskrit volumes. Some editions cover a single khanda. The AI cover paintings illustrate themes from the collection.</p><PuranaShelf/></section>
     <section id="epic-books" hidden={active!=="epic-books"}><div className="section-title"><h2>Epic books</h2></div><EpicShelf/></section>
     <section id="stories" hidden={active!=="stories"}><div className="section-title"><h2>Stories by origin</h2><Link href="/learn">All {storyCatalogue.length} stories →</Link></div>
-      {storyOrigins.map(book=><div key={book}><h3 className="section">{book}</h3><div className="book-shelf">
-        {storyCatalogue.filter(s=>s.book===book).map(s=><a className="book-tile" href={"/story/"+s.id} key={s.id}>
-          <img src={"/art/"+s.art} loading="lazy" alt=""/><div><h3>{s.title}</h3><small>{s.format}</small></div></a>)}
-      </div></div>)}</section>
+      <div className="book-shelf">{storyOrigins.map(book=>{
+        const stories=storyCollection(book);
+        return <Link className="book-tile" href={collectionHref(book)} key={book}>
+          <img src={"/art/"+stories[0].art} loading="lazy" alt=""/><div><h3>{book}</h3><small>{stories.length} stories</small></div></Link>;
+      })}</div></section>
     <section id="guides" hidden={active!=="guides"}><div className="section-title"><h2>Reading guides</h2></div><div className="entry-list">{references.map(readingLink)}</div>
       <div className="actions section"><Link className="btn" href="/explore">Character index</Link><Link className="btn" href="/gallery">Painting gallery</Link></div>
     </section></div>;
