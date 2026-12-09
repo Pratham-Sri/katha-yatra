@@ -1,6 +1,39 @@
 "use strict";
 const {meta,rows}=JSON.parse(document.getElementById("data").textContent);
 const el=id=>document.getElementById(id);
+const rowsEl=el("rows");
+const viewSwitch=document.createElement("div");
+viewSwitch.className="reader-view-switch";
+viewSwitch.setAttribute("role","group");
+viewSwitch.setAttribute("aria-label","Reader view mode");
+const readingButton=document.createElement("button");
+readingButton.type="button";
+readingButton.className="is-selected";
+readingButton.setAttribute("aria-pressed","true");
+readingButton.textContent="Reading view";
+const animatedButton=document.createElement("button");
+animatedButton.type="button";
+animatedButton.setAttribute("aria-pressed","false");
+animatedButton.textContent="Animated view";
+viewSwitch.append(readingButton,animatedButton);
+const animatedStage=document.createElement("section");
+animatedStage.className="reader-animated-stage";
+animatedStage.hidden=true;
+animatedStage.setAttribute("aria-label","Animated scripture view");
+animatedStage.innerHTML='<span class="reader-animated-icon" aria-hidden="true">▶</span><h2>Animated view</h2><p>This scripture reader is ready for future animated scene data. The source text remains available in Reading view.</p>';
+const firstControl=document.querySelector(".controls");
+if(firstControl){ firstControl.before(viewSwitch); firstControl.before(animatedStage); }
+function setReaderView(mode){
+  const animated=mode==="animated";
+  rowsEl.hidden=animated;
+  animatedStage.hidden=!animated;
+  readingButton.classList.toggle("is-selected",!animated);
+  animatedButton.classList.toggle("is-selected",animated);
+  readingButton.setAttribute("aria-pressed",String(!animated));
+  animatedButton.setAttribute("aria-pressed",String(animated));
+}
+readingButton.onclick=()=>setReaderView("read");
+animatedButton.onclick=()=>setReaderView("animated");
 const columns=meta.fields;
 const iast=columns.indexOf("Sanskrit_IAST"), deva=columns.indexOf("Sanskrit_Devanagari");
 const sectionCols=columns.map((key,i)=>({key,i})).filter(({key})=>!["Verse","Subverse","Sanskrit_IAST","Sanskrit_Devanagari"].includes(key));

@@ -2,6 +2,41 @@
 const storage = "kathayatra.shiva.chapter.v1";
 const chapter = document.body.dataset.chapter;
 const resume = document.getElementById("resume");
+const scripture = document.querySelector(".scripture");
+if (scripture) {
+  const article = scripture.closest("article");
+  const switcher = document.createElement("div");
+  switcher.className = "reader-view-switch";
+  switcher.setAttribute("role", "group");
+  switcher.setAttribute("aria-label", "Reader view mode");
+  const readButton = document.createElement("button");
+  readButton.type = "button";
+  readButton.className = "is-selected";
+  readButton.setAttribute("aria-pressed", "true");
+  readButton.textContent = "Reading view";
+  const animatedButton = document.createElement("button");
+  animatedButton.type = "button";
+  animatedButton.setAttribute("aria-pressed", "false");
+  animatedButton.textContent = "Animated view";
+  switcher.append(readButton, animatedButton);
+  const stage = document.createElement("section");
+  stage.className = "reader-animated-stage";
+  stage.hidden = true;
+  stage.setAttribute("aria-label", "Animated scripture view");
+  stage.innerHTML = '<span class="reader-animated-icon" aria-hidden="true">▶</span><h2>Animated view</h2><p>This scripture reader is ready for future animated scene data. The source text remains available in Reading view.</p>';
+  if (article) { article.before(switcher, stage); }
+  const setView = mode => {
+    const animated = mode === "animated";
+    if (article) article.hidden = animated;
+    stage.hidden = !animated;
+    readButton.classList.toggle("is-selected", !animated);
+    animatedButton.classList.toggle("is-selected", animated);
+    readButton.setAttribute("aria-pressed", String(!animated));
+    animatedButton.setAttribute("aria-pressed", String(animated));
+  };
+  readButton.onclick = () => setView("read");
+  animatedButton.onclick = () => setView("animated");
+}
 try {
   if (chapter) {
     localStorage.setItem(storage, chapter);
